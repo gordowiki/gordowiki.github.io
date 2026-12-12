@@ -5,7 +5,7 @@ tags:
   - index
 updated: 2026-12-11
 ---
-Free reference on endurance training and physiology by Gordo Byrn, with sources shown. **[Subscribe to Feel the Byrn](https://feelthebyrn.substack.com/subscribe)** for the books' chapters and the paid posts. New here? Read [[about-this-wiki]] and the [[overview]].
+Free reference on endurance training and physiology by Gordo Byrn, with sources shown. **[Subscribe to Endurance Essentials](https://feelthebyrn.substack.com/subscribe)** for the books' chapters and the paid posts. New here? Read [[about-this-wiki]] and the [[overview]].
 
 ## Start here
 - [[overview|Athletics Wiki: overview]]: Entry point: what this wiki covers, how it is organized, the main ideas, and where the gaps are.

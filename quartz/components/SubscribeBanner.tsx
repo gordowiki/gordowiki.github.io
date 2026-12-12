@@ -10,7 +10,7 @@ export default (() => {
           <em>Endurance Essentials</em> (Feel the Byrn) by Gordo Byrn.
         </div>
         <a class="subscribe-button" href={SUBSCRIBE_URL} target="_blank" rel="noopener">
-          Subscribe to Feel the Byrn
+          Subscribe to Endurance Essentials
         </a>
       </div>
     )

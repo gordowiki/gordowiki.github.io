@@ -16,7 +16,7 @@ export default (() => {
       <div class={`support-block ${displayClass ?? ""}`}>
         <div class="support-row">
           <a class="support-subscribe" href={SUBSCRIBE_URL} target="_blank" rel="noopener">
-            Subscribe to Feel the Byrn (Endurance Essentials)
+            Subscribe to Endurance Essentials
           </a>
           {KOFI_URL !== "" ? (
             <a class="support-kofi" href={KOFI_URL} target="_blank" rel="noopener">

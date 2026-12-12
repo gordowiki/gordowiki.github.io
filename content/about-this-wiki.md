@@ -20,7 +20,7 @@ updated: 2026-12-11
 Everything in this wiki is free. The chapters of Gordo's books and many posts live on [Endurance Essentials](https://feelthebyrn.substack.com/); some are paid, with a free preview, and the wiki links straight to them. See the book pages: [[book-how-to-train]], [[book-from-lemon-to-legend]], [[book-low-mileage-marathoner]], [[book-physics-of-performance]].
 
 ## Support the wiki
-- **[Subscribe to Feel the Byrn](https://feelthebyrn.substack.com/subscribe)**: the best way to support the work and read the full chapters.
+- **[Subscribe to Endurance Essentials](https://feelthebyrn.substack.com/subscribe)**: the best way to support the work and read the full chapters.
 - **Tip jar (Ko-fi):** link coming soon *(placeholder)*.
 
 ## Feedback and questions

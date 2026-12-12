@@ -8,7 +8,7 @@ export const sharedPageComponents: SharedLayout = {
   afterBody: [Component.SupportBlock()],
   footer: Component.Footer({
     links: {
-      "Subscribe to Feel the Byrn": "https://feelthebyrn.substack.com/subscribe",
+      "Subscribe to Endurance Essentials": "https://feelthebyrn.substack.com/subscribe",
       "About this wiki": "https://gordowiki.github.io/about-this-wiki",
     },
   }),

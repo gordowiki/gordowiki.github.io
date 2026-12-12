@@ -9,4 +9,4 @@ Spot a mistake, want a topic covered, or have a question about training? [Email 
 
 Gordo reads these when he can; not every note gets a personal reply.
 
-Prefer to read more first? [Subscribe to Feel the Byrn](https://feelthebyrn.substack.com/subscribe) or see [[about-this-wiki]].
+Prefer to read more first? [Subscribe to Endurance Essentials](https://feelthebyrn.substack.com/subscribe) or see [[about-this-wiki]].
