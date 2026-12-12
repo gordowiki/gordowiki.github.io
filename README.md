@@ -1,4 +1,4 @@
-# Athletics Wiki
+# Endurance Sport Wiki
 
 Free reference on endurance training and physiology by Gordo Byrn, published at https://gordowiki.github.io.
 

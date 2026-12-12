@@ -1,5 +1,5 @@
 ---
-title: "Athletics Wiki"
+title: "Endurance Sport Wiki"
 description: "Free reference on endurance training and physiology by Gordo Byrn."
 tags:
   - index
@@ -8,8 +8,8 @@ updated: 2026-12-11
 Free reference on endurance training and physiology by Gordo Byrn, with sources shown. **[Subscribe to Endurance Essentials](https://feelthebyrn.substack.com/subscribe)** for the books' chapters and the paid posts. New here? Read [[about-this-wiki]] and the [[overview]].
 
 ## Start here
-- [[overview|Athletics Wiki: overview]]: Entry point: what this wiki covers, how it is organized, the main ideas, and where the gaps are.
-- [[about-this-wiki|About this wiki]]: What the Athletics Wiki is, how to read it, and how to support or contact it.
+- [[overview|Endurance Sport Wiki: overview]]: Entry point: what this wiki covers, how it is organized, the main ideas, and where the gaps are.
+- [[about-this-wiki|About this wiki]]: What the Endurance Sport Wiki is, how to read it, and how to support or contact it.
 - [[podcast-summaries|Podcast summaries]]: Index of the podcast and interview summaries in this wiki: who, what they cover, and how many episodes.
 - [[contradictions-and-gaps|Contradictions, tensions, and gaps]]: Explicit list of conflicting claims inside Gordo's writing, between Gordo and other sources, and between agents; plus ingest gaps.
 

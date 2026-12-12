@@ -1,11 +1,11 @@
 ---
 title: "About this wiki"
-description: "What the Athletics Wiki is, how to read it, and how to support or contact it."
+description: "What the Endurance Sport Wiki is, how to read it, and how to support or contact it."
 tags:
   - about
 updated: 2026-12-11
 ---
-**Athletics Wiki** is a free reference on endurance training and physiology by **Gordo Byrn**: how to train, recover, fuel, test, and race, with the evidence and the sources shown. It is the free companion to *Endurance Essentials* (Feel the Byrn), Gordo's Substack, and to his books.
+**Endurance Sport Wiki** is a free reference on endurance training and physiology by **Gordo Byrn**: how to train, recover, fuel, test, and race, with the evidence and the sources shown. It is the free companion to *Endurance Essentials* (Feel the Byrn), Gordo's Substack, and to his books.
 
 ## How to read a page
 - Every page cites where its claims come from; source pages say what the source is.
