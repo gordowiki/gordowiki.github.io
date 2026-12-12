@@ -25,6 +25,7 @@ import Flex from "./Flex"
 import ConditionalRender from "./ConditionalRender"
 import SubscribeBanner from "./SubscribeBanner"
 import SupportBlock from "./SupportBlock"
+import WipNote from "./WipNote"
 
 export {
   ArticleTitle,
@@ -54,4 +55,5 @@ export {
   ConditionalRender,
   SubscribeBanner,
   SupportBlock,
+  WipNote,
 }
