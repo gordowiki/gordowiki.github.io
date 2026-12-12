@@ -1,5 +1,5 @@
 ---
-title: "Endurance Sport Wiki: overview"
+title: "Endurance Wiki: overview"
 description: "Entry point: what this wiki covers, how it is organized, the main ideas, and where the gaps are."
 tags:
   - overview

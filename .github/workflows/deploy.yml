@@ -1,4 +1,4 @@
-name: Deploy Endurance Sport Wiki to GitHub Pages
+name: Deploy Endurance Wiki to GitHub Pages
 
 on:
   push:

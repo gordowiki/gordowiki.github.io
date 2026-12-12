@@ -18,6 +18,21 @@ PageTitle.css = `
   font-size: 1.75rem;
   margin: 0;
   font-family: var(--titleFont);
+  white-space: nowrap;
+}
+.page-title a {
+  white-space: nowrap;
+}
+@media (max-width: 480px) {
+  .page-title {
+    flex-shrink: 0;
+    font-size: clamp(1.2rem, 6vw, 1.5rem);
+    letter-spacing: -0.01em;
+  }
+  /* icon-only search button on narrow screens so the title fits on one line */
+  .sidebar.left .search > .search-button > p {
+    display: none;
+  }
 }
 `
 

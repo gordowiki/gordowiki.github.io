@@ -8,7 +8,7 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Endurance Sport Wiki",
+    pageTitle: "Endurance Wiki",
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,

@@ -41,6 +41,9 @@ export default (() => {
   text-decoration: none;
   white-space: nowrap;
 }
+@media (max-width: 480px) {
+  .subscribe-banner a.subscribe-button { white-space: normal; text-align: center; flex: 1 1 100%; }
+}
 .subscribe-banner a.subscribe-button:hover { background: #ffe9a8; color: #222; }
 `
   return SubscribeBanner
