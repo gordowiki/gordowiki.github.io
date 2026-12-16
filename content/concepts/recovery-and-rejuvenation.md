@@ -3,7 +3,7 @@ title: "Recovery and rejuvenation"
 description: "Easy days, rejuvenation weeks, return from illness, off days, and 'three on, one off'."
 tags:
   - concept
-updated: 2026-12-05
+updated: 2026-12-16
 ---
 ## Gordo
 - Four of seven days easy and easy means active; each easy session should leave you better than you started; avoid needing a full week to recover from a Run-Focus Week ([[book-low-mileage-marathoner]], Ch2). Chapter 6: Recovery On Demand, including a rejuvenation week and return from illness.
@@ -26,3 +26,6 @@ Related: [[hrv-and-readiness]], [[sleep-and-stress]].
 ## Posts ingest, 2010 to 2024 (2026-12-05)
 - "Recovery is what truly scares the highly motivated" (2022-05-02, [[src-gw-posts-03]]). Take double days off every week (2022-08-11). "Trade low quality days for high quality weeks" (2022-09-01, [[src-gw-posts-04]]).
 - "Life-best performances require life-best recovery"; space stressful days; recovery is best taken proactively (2024-07-08, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)). See [[overtraining-and-burnout]].
+
+## Off-season long-form summary (added 2026-12-16)
+- The off-season in Gordo's published writing, with open items: [[src-gw-off-season-summary]].

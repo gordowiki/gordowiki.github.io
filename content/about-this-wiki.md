@@ -10,7 +10,7 @@ updated: 2026-12-11
 ## How to read a page
 - Every page cites where its claims come from; source pages say what the source is.
 - **Gordo's position** is kept separate from **outside experts** (who are quoted and attributed, never turned into Gordo's view) and from **bot estimates** (analysis by AI agents, labeled "bot estimate, unverified").
-- **Large cohort studies** outrank expert practice, and expert practice outranks individual experience, when sources disagree.
+- **Large cohort studies** outrank expert practice, and expert practice outranks individual experience, when sources disagree. How we judge a study: [[what-constitutes-good-evidence]].
 - Entries marked *gordo-ruling* record a decision Gordo made when two sources disagreed. [[contradictions-and-gaps]] lists the tensions and open items.
 - Swedish and Norwegian podcast sources are machine-translated; those pages carry a warning and low-confidence figures are flagged.
 - Digest pages summarize posts (title, first paragraphs, key sentences); they are not word-for-word reads.

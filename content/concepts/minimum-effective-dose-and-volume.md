@@ -3,7 +3,7 @@ title: "Minimum effective dose versus volume"
 description: "Two ideas Gordo holds together: do the minimum necessary, and volume explains performance."
 tags:
   - concept
-updated: 2026-12-06
+updated: 2026-12-14
 ---
 - **Minimum effective dose (2014):** from [[joe-friel]], "the minimum dose of the most specific training to achieve the goal", against his own old default of "a little more than the maximum dose that my life can possibly withstand" (about five hours a day) ([[src-gw-posts-01]]). 2021: "We do the minimum necessary to achieve our goals" ([[src-gw-posts-03]]).
 - **Volume explains performance (2023 to 2024):** "Volume links most closely to performance" (after studying Olav Aleksander Bu, 2023-01-26, [[src-gw-posts-04]]); "Never trade volume for intensity" (2023-03-23, [[src-gw-posts-05]]); "Volume Unlocks Performance" (2023-08-31, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)); "this would become clearer if you did a lot more volume" (2024-02-22, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)); "If you want to absorb intensity then VOLUME is the best way to prepare" (Epic Camp 2024, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)).
@@ -17,3 +17,8 @@ Related: [[five-two-week-and-basic-week]], [[thousand-day-plan]], [[podcast-summ
 ## Posts ingest, 2024 to 2026 (2026-12-05)
 - 2025: "Compound adaptive volume is the primary driver of endurance gains"; "Everyone is a volume responder"; "Cut adaptive volume, performance will decline" ([Endurance Essentials archive](https://feelthebyrn.substack.com/archive)). 2026: "Volume is a proxy for energy turnover" ([Endurance Essentials archive](https://feelthebyrn.substack.com/archive)); "More Is More" (HTT Ch17, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)).
 - Counterweight in the same years: "Two years ago, I thought my goal was to get to the point where I could handle four high-stress days per week. I was wrong" (2025-07-28, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)); "don't get tired training fitness you'll never use" (LMM, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)). Volume yes, loading days few.
+
+## Health dose evidence added 2026-12-14 (agent reports)
+- UK Biobank VILPA: in 25,241 nonexercisers, a median of three 1 to 2 minute vigorous bouts a day went with 38 to 40% lower all-cause mortality (observational; wrist-scored intensity) ([[src-phys-intensity-and-health]]).
+- Cooper Center runners: benefit similar at all running speeds ([[src-phys-intensity-and-health]]).
+- AF review: Claessen says the biggest gain is from inactive to active, with more benefit to about 3 to 6 hours a week and debate beyond that; the team's cross-check grades this Supported. Consistent with Gordo's ruling that health volume and performance volume are separate questions (item 52).

@@ -3,7 +3,7 @@ title: "Threshold (LT1 and LT2)"
 description: "First and second lactate thresholds, where Gordo places them, and the Norwegian and North American naming clash."
 tags:
   - concept
-updated: 2026-12-06
+updated: 2026-12-16
 ---
 ## Gordo's position (gordo-writing)
 - **LT1** (first threshold) is "the fastest pace/power achieved at baseline lactate" and sits at the top of Zone 1 or bottom of Zone 2; it lies inside the Green Zone ([[src-gw-zones-and-lactate]], 2026-03-30 and 2026-11-18; [[book-how-to-train]], Ch8).
@@ -20,3 +20,6 @@ updated: 2026-12-06
 - **Continuous work (gordo-ruling, 2026-12-05):** all athletes need to be careful with continuous Tempo; fit athletes also need to watch continuous Zone 4, because they can hold it long enough to get depleted. See [[norwegian-method]] and [[core-pace]].
 
 Related: [[double-threshold]], [[lactate-testing]], [[training-zones]].
+
+## Tveiten and Bu (added 2026-12-16)
+- [[arild-tveiten]] and [[olav-aleksander-bu]]: well-controlled threshold work near the maximal lactate steady state is the workhorse for Olympic distance; stretch threshold duration before raising intensity (TTS264 1:08:00) [E] ([[src-tveiten-bu-summary]]).

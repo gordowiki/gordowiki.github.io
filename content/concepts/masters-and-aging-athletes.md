@@ -3,7 +3,7 @@ title: "Masters and aging athletes"
 description: "How Gordo's advice for athletes over 45 developed: energy pool, strength, injury gaps, and the shift away from top-end work."
 tags:
   - concept
-updated: 2026-12-05
+updated: 2026-12-16
 ---
 Recurring topic in Gordo's writing from 2014 onward (`gordo-writing`).
 
@@ -18,3 +18,10 @@ Recurring topic in Gordo's writing from 2014 onward (`gordo-writing`).
 - **2024 to 2026:** the comeback itself (Developmental to Competitive to Top Amateur loading from May 2022, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)) became the case study for [[book-how-to-train]] and [[thousand-day-plan]].
 
 Related: [[strength-training]], [[injury-and-the-six-week-rule]], [[recovery-and-rejuvenation]], [[training-weight-and-body-composition]].
+
+## AF and intensity evidence for older athletes (agent reports, 2026-12-14)
+- AF: excess in veteran male endurance athletes is real but its size depends on design; no dose cutoff is established.
+- Generation 100 (ages 70 to 77) is the only outcome trial of 4x4 training and was not significant versus control ([[src-phys-intensity-and-health]]).
+
+## Dan Lorang (podcast research, approved 2026-12-16)
+- [[dan-lorang]], his own over-40 section: "The older we get the more we have to take care about recovery" (R25 S2); with work and family, disrupted sleep signals too much overall load (R25 S2 to S3). His professionals in their forties asked for the full program, and recovery, nutrition, and sleep mattered more (TTS417 51:08 to 53:48). He says this is experience, not data (TTS417 46:00) [E] ([[src-lorang-summary]], section 4.4). No large-cohort evidence in endurance athletes.

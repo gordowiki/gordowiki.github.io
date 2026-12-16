@@ -3,7 +3,7 @@ title: "Altitude and heat"
 description: "Heat acclimatization, camp altitude, and sea-level heat protocols."
 tags:
   - concept
-updated: 2026-12-06
+updated: 2026-12-16
 ---
 ## Almgren ([[src-almgren-summary]])
 - Camps at Sierra Nevada (about 2,300 m), St. Moritz, Flagstaff (about 2,000 m, ninth time) (OAB60).
@@ -17,6 +17,9 @@ updated: 2026-12-06
 ## Bockel (via [[src-msmrl-20]])
 Minimum three weeks to acclimatize to humidity; mild sauna about half an hour after long sessions; watts stay the same in heat, HR rises.
 
+## Brownlee (his claims; [[src-brownlee-summary]])
+- [[alistair-brownlee]], his reading of the literature: hold core temperature near 38.5°C for about seven to 10 hours in 45 to 60 minute sessions (AE 26:29, SR 12:06); he says he is not a heat expert (AE 18:00). Use a thermometer and a plan to stop and cool; pace first (SR 16:42, SR 23:41) [E/I]. Exertional heat stroke is a medical emergency (ACSM 2021 consensus; no N); the guideline is repeated exercise-heat exposure over one to two weeks (Racinais 2015; no N), not a 38.5°C target. His taurine product for heat has only small trials (see [[supplements-bicarbonate-and-caffeine]]).
+
 ## Gordo
 - Home altitude about 5,500 ft (1,700 m) in Boulder; tests at home and in Finland agreed ([[src-gw-zones-and-lactate]], 2025-07-21). Altitude series 2023 (seven posts) is in the corpus but unread ([Feel the Byrn archive](https://feelthebyrn.substack.com/archive)).
 - Core Pace of 4:08 per km is 70.3 pace at altitude and Zone 2 pace at sea level ([[src-gw-epic-camps-and-seasons]], 2025-07-24).
@@ -27,3 +30,9 @@ Gordo's own altitude and heat protocols are not yet ingested; the 2023 altitude 
 ## Posts ingest, 2010 to 2024 (2026-12-05)
 - Hellemans altitude series (May 2023 to Dec 2023): live high train high, response depends on training history, altitude tents, intermittent hypoxic exposure (5 minutes on, 5 off, 60 to 90 minutes a day), and don't try altitude for the first time before a major event ([[src-gw-posts-05]], [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)).
 - As an elite Gordo cycled altitude: Christchurch winters, Boulder summers (2023-12-04, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)). Björn Andersson's kryptonite was heat ([[src-gw-posts-04]]).
+
+## In progress and private (2026-12-14)
+- **Sauna and heat research review (approved 2026-12-16):** the bot team's review tried to disprove two statements, and both partly hold ([[src-heat-sauna-review]]). Heat acclimation produces large body changes for racing in the heat (about 17 beats per minute lower end-exercise heart rate and 0.43 °C lower core temperature after about eight days; adequately sized pools of small trials), and race performance in the heat points the same way, but by how much is uncertain (3.1%, 211 people; small; low weight). Benefits outside the heat (hemoglobin mass, cool-weather performance) are not shown. Sauna: the Finnish Kuopio cohort is well run but shows a link, not cause (association only); reverse causation probably explains part of the link, though dropping the first five years of deaths only moved the result from hazard ratio 0.60 to 0.66. Coaches' practical schedule is Mujika's three-phase plan [E]. How the grades work: [[what-constitutes-good-evidence]]. The bot team's evidence standard is also set out in [[what-constitutes-good-evidence|What Constitutes Good Evidence]].
+
+## Dan Lorang (podcast research, approved 2026-12-16)
+- [[dan-lorang]]: heat blocks of 3 to 4 weeks with about five 1-hour sessions a week (R25 S5), or 14 days on site taken easy before a hot race (BZ63 1:29:30); for the Kona 2023 build, indoor training plus a periodized after-session sauna or hot bath, "not every day"; overdoing it means "you can also cook your athletes" (TTS417 40:46 to 41:43) [E] ([[src-lorang-summary]], section 5.3). Altitude only for athletes who "have already a good level"; two weeks somewhere warm may make more sense (R25 S4) [E]. The after-session sauna and hot-bath part rests on small trials (low weight) ([[src-heat-sauna-review]]).

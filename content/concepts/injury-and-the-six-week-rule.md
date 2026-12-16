@@ -3,7 +3,7 @@ title: "Injury, the six-week ceiling, and unforced errors"
 description: "Gordo's six-week mileage rule and his 2025 injury; how Almgren handles injury risk."
 tags:
   - concept
-updated: 2026-12-05
+updated: 2026-12-14
 ---
 ## Gordo (gordo-writing)
 - **Hubris:** a six-week block averaged about 61 km per week (61.9, 66.7, 70.8, 52.4, 52.7, 58.4 km), then injury; a femoral shaft bone stress injury was suspected, an MRI ruled it out, and a likely chronic inflammation, bursitis, or tendonitis remained ([[book-how-to-train]], Ch16).
@@ -30,3 +30,6 @@ Related: [[low-mileage-running]], [[recovery-and-rejuvenation]].
 - **2026:** Staying Unbroken (LMM): Johan's version: the average six-week mileage before the first sign of problems becomes the ceiling for the next year ([Endurance Essentials archive](https://feelthebyrn.substack.com/archive)). When More Ceases To Work (Mar 2026): early-2025 femoral symptoms, his pre-injury line "If something is going to break then I want it to happen in the winter", log the first sign ([Endurance Essentials archive](https://feelthebyrn.substack.com/archive)).
 - Evolution of the six-week idea: 2017 "it takes six weeks to create an overuse injury" (a doctor friend's heuristic) to 2024 "look back six weeks" to 2026 six-week mileage ceiling (from [[johan-rojler]]).
 - Alternatives: once saw water running and similar as "bandaids"; elite friends' success "opened my eyes" (2024-12-09, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)).
+
+## Chronic soreness (LMM post, 2026-12-14)
+- "Chronic Soreness: is not part of my training system." Constant soreness means the loading system is off; "Injuries start as soreness that doesn't clear." Cross-training and the back-to-back weekly Easy Days are there to reduce soreness. You should feel great for the first Tempo Day each week; if not, drop the X-Day and shift to a Basic Week with one or two Tempo Days ([[src-gw-lmm-unforced-errors-2026]], 2026-12-14). See [[five-two-week-and-basic-week]], [[x-day-and-run-focus-week]].

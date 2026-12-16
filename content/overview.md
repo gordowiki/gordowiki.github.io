@@ -3,7 +3,7 @@ title: "Endurance Wiki: overview"
 description: "Entry point: what this wiki covers, how it is organized, the main ideas, and where the gaps are."
 tags:
   - overview
-updated: 2026-12-06
+updated: 2026-12-14
 ---
 **What this wiki covers:** endurance training, physiology, Gordo Byrn's own training and data, and his sport books. It is the free companion to *Endurance Essentials* (Feel the Byrn), where the books' chapters and the paid posts live. See [[about-this-wiki]] for how to read it.
 

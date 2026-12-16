@@ -3,7 +3,7 @@ title: "Nutrition and fueling"
 description: "Fueling scales with the energy cost of the session, not its zone, and with athlete level on easy days; race fueling versus Almgren and Bockel."
 tags:
   - concept
-updated: 2026-12-06
+updated: 2026-12-16
 ---
 ## Gordo's position (gordo-writing)
 - Fuel follows energy cost: at about 78 kg and 240 W he burns about 1,000 kcal per hour with HR in the low 130s, and fat oxidation falls beyond that; Green Zone sessions need little sports nutrition; Zone 3 is costly because fat oxidation is reduced ([[src-gw-nutrition-and-weight]], 2026-03-09).
@@ -21,9 +21,10 @@ updated: 2026-12-06
 - [[dirk-bockel]] (via [[src-msmrl-20]]): 120 to 130 g per hour; "A Ferrari is worth nothing when you put in some diesel"; give recovery carbohydrate "enough, not extra".
 - [[kristian-blummenfelt]] (his claims): his own fueling started at about 60, maybe 80 g/h, and rose to 160 g/h (TM26 53:11). Separately, he says the field's old upper limit was 80-90 g/h (DSBL25 05:52-06:42) ([[src-blummenfelt-lovseth-summary]]). See [[podcast-summaries|podcast summaries]].
 - [[solveig-lovseth]] (her claims): Kona 2025 bike about 140-150 g/h, race average 145 g/h; she has never had GI problems ([[src-blummenfelt-lovseth-summary]], TP25L).
+- [[alistair-brownlee]] (his claims): his Ironman rate was 120 g per hour, 1:1 glucose to fructose, with salt (PER 36:53) [I]; he suggests about 80 g per hour for most people (TTS 1:08:24, SR 40:15), which matches his own two-gel product, and says runs under an hour need no fuel (AE 48:33). Rehearse the plan at least five times (AE 41:31). No large-cohort evidence for 120 g per hour; above 90 g per hour needs gut training (small trials, N = 20; small; low weight). He founded True Fuels ([[src-brownlee-summary]]).
 
 ## Agreements and disagreements
-- **Half marathon fueling (gordo-ruling, 2026-12-05):** the wiki's stance is Gordo's view, about 150 g per hour as in [[book-low-mileage-marathoner]]. Almgren's none-during approach (a gel before the start) is his ([[src-almgren-summary]], RE2, CITIUS, ML240). Context also differs (amateur at about 1:30 pace versus a world-class half runner at about 58 to 59 minutes).
+- **Half marathon fueling (gordo-ruling, 2026-12-05; corrected 2026-12-14):** the wiki's stance is Gordo's view: fueling scales with the energy cost of the session. His about 150 g per hour in a half marathon ([[book-low-mileage-marathoner]]) is what he can consume (I, his own experience; n of 1), not a recommendation or baseline for others. For others, use the consensus range: 30 to 60 g per hour for one to 2.5 hours and up to 90 g per hour beyond 2.5 to 3 hours (S, consensus guideline; no N; ACSM/AND/DC 2016, cited in [[src-brownlee-summary]]). Almgren's none-during approach (a gel before the start) is his ([[src-almgren-summary]], RE2, CITIUS, ML240). Context also differs (amateur at about 1:30 pace versus a world-class half runner at about 58 to 59 minutes).
 - **Agree:** trainability of the gut (Gordo's Roth lessons, Almgren, Bockel).
 
 Related: [[energy-turnover]], [[training-weight-and-body-composition]], [[supplements-bicarbonate-and-caffeine]].
@@ -43,3 +44,10 @@ Related: [[energy-turnover]], [[training-weight-and-body-composition]], [[supple
 - **2025:** limit sports drink on low-volume days; breakfast after the first session on low-volume days (Apr 2025, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)). Burnout return: "Eliminate sports nutrition and sugary snacks, replace with real food" for at least 15 weeks (Dec 2025, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)). HTT Ch4 preview: increased carbohydrate in core nutrition, especially after training ([Endurance Essentials archive](https://feelthebyrn.substack.com/archive)). "Fitness is a Function of Flux, Frequency and Fueling" (Dec 2025, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)).
 - **2026:** gradually raising race intake and trialing bicarb (heard from Blummenfelt and David Roche), Maurten hydrogels (Mar 2026); balance high-sugar days with real-food days for gut health (Apr 2026) ([Endurance Essentials archive](https://feelthebyrn.substack.com/archive)). Season: carbs every time heart rate left the Green Zone, gut trained to 250 g an hour ([[nationals-2026]], [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)). "No velocity without power and no power without calories" (LMM, Nov 2026, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)).
 - These include a health-block context (the December 2025 burnout return) and race-build fueling. **gordo-ruling, 2026-12-05:** the through-line is energy cost and athlete level, not zone (items 32 and 45).
+
+## Depletion training does not work (LMM post, 2026-12-14)
+- Do not restrict calories on faster days. On Tempo and X-Days, fully fuel the workouts and the supplemental sessions placed on those days; if appetite drops as heart rate rises, use smart intake timing with sports nutrition products. Most days are Easy Days, where you can drop sports nutrition products and eat a low-sugar, low-processed diet ([[src-gw-lmm-unforced-errors-2026]], 2026-12-14).
+- Agreement: matches the Nov 2026 seminar ("adaptation days," not depletion days) and the 2025 tactic of no sports nutrition on easy days ([[src-zone-seminar-bek]]; [[src-gw-nutrition-and-weight]], 2025-06-16). For how this sits with "no sports nutrition needed up to about 14 h per week" ([[book-how-to-train]], Ch4) and the seminar's 3 to 5 hour athletes, see [[contradictions-and-gaps]] item 70.
+
+## Dan Lorang (podcast research, approved 2026-12-16)
+- [[dan-lorang]]: fasted training for age groupers only if built slowly, never for hard sessions or 3-hour rides (TT1 34:09 to 35:48); pros use "Low-Carb" not "No Carb" (TT1 36:07); practice 80 g of carbohydrate an hour for races (OER2 55:56) [E] ([[src-lorang-summary]], section 5.7). Gordo's position differs on depletion work; see [[contradictions-and-gaps]] item 89.

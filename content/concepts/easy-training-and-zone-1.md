@@ -3,7 +3,7 @@ title: "Easy training and Zone 1"
 description: "Why Gordo trains mostly in Zone 1, how he finds it, and how it compares with Seiler's and the Norwegian views."
 tags:
   - concept
-updated: 2026-12-06
+updated: 2026-12-14
 ---
 > [!info] Simple HRmax caps (book numbers)
 > Without lactate testing: Green up to about 75% of HRmax and Tempo up to about 85% of HRmax. Beginners are safer starting lower: under about 70% of HRmax for Green and under about 80% for Tempo. When unsure, skew errors left (make mistakes on the easy side). These are caps, not targets, and heart rate at a given effort changes from day to day.
@@ -43,3 +43,6 @@ Agree: Almgren, Bakken, and Gordo all keep easy running easy. Different: Almgren
 
 ## Heart remodeling and easy-zone duration (2026-12-05)
 **Not medical advice.** On [[src-msmrl-16]] (00:47:28 to 00:50:58), [[guido-claessen]] said observational training-and-MRI work from his group found that time in zone 1, zone 2, and up to zone 3 explained most of the measured athlete's-heart enlargement, more than high-intensity time. It was not a randomized trial, and young elites also had higher total volume than masters athletes, so zone mix and hours are hard to separate. [[andre-la-gerche]] added that rest and a low resting heart rate also stretch the heart (00:51:00 to 00:53:19). This is about cardiac remodeling, not a new Zone 1 prescription, but it sits with Gordo's emphasis on easy duration. See [[training-load-tss-and-ctl]].
+
+## Do not drop easy training (LMM post, 2026-12-14)
+- Dropping easy training when life gets busy or fatigue builds is "a mistake." "Easy training is the foundation because energy turnover is the primary driver of endurance adaptations." If fatigue, soreness, and inconsistency appear, adjust Tempo and X-Day targets instead ([[src-gw-lmm-unforced-errors-2026]], 2026-12-14). See [[energy-turnover]].

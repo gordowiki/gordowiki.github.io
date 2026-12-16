@@ -10,6 +10,7 @@ Free reference on endurance training and physiology by Gordo Byrn, with sources 
 ## Start here
 - [[overview|Endurance Wiki: overview]]: Entry point: what this wiki covers, how it is organized, the main ideas, and where the gaps are.
 - [[about-this-wiki|About this wiki]]: What the Endurance Wiki is, how to read it, and how to support or contact it.
+- [[what-constitutes-good-evidence|What Constitutes Good Evidence]]: Plain-English guide to our evidence rule, built by Gordo with the bot team: how big a study needs to be, why the range of likely results matters more than headcount, how studies that only show a link are labeled, and the S, E, and I tags.
 - [[podcast-summaries|Podcast summaries]]: Index of the podcast and interview summaries in this wiki: who, what they cover, and how many episodes.
 - [[contradictions-and-gaps|Contradictions, tensions, and gaps]]: Explicit list of conflicting claims inside Gordo's writing, between Gordo and other sources, and between agents; plus ingest gaps.
 
@@ -62,6 +63,7 @@ Free reference on endurance training and physiology by Gordo Byrn, with sources 
 - [[training-weight-and-body-composition|Training weight and body composition]]: Strongest training weight, race weight, and his stated weights; and the KOM Bot system weight note.
 - [[training-zones|Training zones]]: Green, Tempo, and Red zones and the five-zone scale; how Gordo's zone grouping changed between 2023 and 2026.
 - [[vo2max-and-high-intensity|VO2max and high-intensity training]]: VO2 blocks, HIIT, and SIT; use Zone 5 when race goals and the current fitness profile call for it, not by athlete level.
+- [[what-constitutes-good-evidence|What Constitutes Good Evidence]]: Plain-English guide to our evidence rule, built by Gordo with the bot team: how big a study needs to be, why the range of likely results matters more than headcount, how studies that only show a link are labeled, and the S, E, and I tags.
 - [[youth-athletic-development|Youth athletic development]]: Gordo's recurring advice on raising fit and fast kids, from parenting posts and Johan's LTAD background.
 
 ## Protocols
@@ -85,11 +87,14 @@ Free reference on endurance training and physiology by Gordo Byrn, with sources 
 
 ## People
 - [[alan-couzens|Alan Couzens]]: Coach and sport scientist; co-host of MSMRL; credited by Gordo with the bottom-out Zone 1 method and athlete-type writing.
+- [[alistair-brownlee|Alistair Brownlee]]: British triathlete from Leeds, two-time Olympic champion (2012, 2016 per hosts); consistency and mostly easy volume as the dose; subject of a 15-interview podcast research project (filed 2026-12-14); outside expert.
 - [[andreas-almgren|Andreas Almgren]]: Swedish distance runner; double threshold exponent; 12:44 5K, 26:45 10K, 58:06 half European record, New York marathon debut 2:06:01 (host-reported); outside expert.
 - [[andre-la-gerche|André La Gerche]]: Sports cardiologist and researcher; MSMRL 16 guest; shared senior author on the 2026 exercise blood-pressure and atrial fibrillation paper.
+- [[arild-tveiten|Arild Tveiten]]: Former head coach and sport director of Norwegian triathlon through Paris 2024, now high performance director of Norwegian Swimming; outside expert in the Tveiten and Bu podcast research.
 - [[bek-olimjon|Bek Olimjon]]: Seminar partner on zones (Nov 15, 2026); tested by Gordo.
 - [[bjorn-andersson|Björn Andersson]]: Swedish triathlete Gordo rode with; Basic Week of seven key workouts.
 - [[clas-bjorling|Clas Björling]]: Former Swedish Ironman record holder, Gordo's training partner, overtraining case study.
+- [[dan-lorang|Dan Lorang]]: Triathlon and cycling coach (Frodeno, Haug, Charles-Barclay; Red Bull-BORA-hansgrohe, Lidl-Trek from August 2026); a repeating cycle of training priorities plus heavy individualization; subject of an eight-episode podcast research project (approved and filed 2026-12-16); outside expert.
 - [[dirk-bockel|Dirk Bockel]]: Triathlete interviewed on MSMRL 20; one peak, four months of focus, and training the gut.
 - [[guido-claessen|Guido Claessen]]: Sports cardiologist and researcher; MSMRL 16 guest; co-author of the 2026 exercise blood-pressure and atrial fibrillation paper.
 - [[ien-hellemans|Ien Hellemans]]: Sports nutritionist who co-wrote Lemon Ch3 and checked Top Amateur Nutrition.
@@ -106,6 +111,7 @@ Free reference on endurance training and physiology by Gordo Byrn, with sources 
 - [[magnus-ditlev|Magnus Ditlev]]: Danish long-distance triathlete; subject of Christensen's 2025 IJSPP race-simulation case study.
 - [[marius-bakken|Marius Bakken]]: Norwegian author (MD) of the book Gordo builds the Norwegian-method series and marathon plan on.
 - [[nils-van-der-poel|Nils van der Poel]]: Swedish speed skater; his manifesto triggered Gordo's 1,000-day return and the 5:2 week.
+- [[olav-aleksander-bu|Olav Aleksander Bu]]: Engineer and performance scientist behind the Norwegian triathlon testing and intensity control (Blummenfelt, Iden); outside expert in the Tveiten and Bu podcast research.
 - [[peter-swoboda|Peter Swoboda]]: Leeds cardiologist; corresponding author of the 2025 VENTOUX study; guest on the September 2026 Real Science of Sport episode on the athlete's heart.
 - [[rich-roll|Rich Roll]]: Podcast host; interviewed Gordo in Oct 2022; mentioned in the Norwegian context.
 - [[scott-molina|Scott Molina]]: Former Ironman Hawaii champion, Gordo's early mentor; originator of the three-year commitment and the magic formula.
@@ -126,11 +132,19 @@ Free reference on endurance training and physiology by Gordo Byrn, with sources 
 - [[src-almgren-maratonlabbet-extra|Almgren on Maratonlabbet: ML177, ML188, ML250, ML253]]: Four Swedish episodes read via rough machine translation for the backlog ingest.
 - [[src-almgren-podcasts|Almgren podcast episode list]]: Episode codes, dates, and transcript quality for the Almgren interviews used in the wiki.
 - [[src-almgren-summary|Almgren podcast summary (Physiology agent)]]: Physiology agent's v2 cited long summary of 17 Almgren interviews from 2025 to 2026, plus host-only ML253 and seven older Maratonlabbet episodes; the main Almgren source.
+- [[src-tveiten-bu-summary|Arild Tveiten and Olav Aleksander Bu long summary (eight podcast episodes)]]: Bot team summary of eight podcast episodes with the Norwegian triathlon coaches Arild Tveiten and Olav Aleksander Bu: long-term development, easy really means easy, threshold and lactate, testing, and amateur advice; final v2 text, Dec 11, 2026; chosen for the public wiki 2026-12-16.
 - [[src-blummenfelt-lovseth-podcasts|Blummenfelt and Løvseth podcast episode list]]: Episode codes, dates, and transcript quality for the 17 Norwegian interviews used in the Blummenfelt and Løvseth research.
 - [[src-blummenfelt-lovseth-summary|Blummenfelt and Løvseth podcast summary (Physiology, house style)]]: Approved house-style summary and one-pagers of 17 Norwegian podcast transcripts for Kristian Blummenfelt and Solveig Løvseth; the main source for this research.
 - [[src-phys-blummenfelt-met|Blummenfelt MET and DLW analyses (Physiology agent)]]: Physiology's MET-hour estimates for Kristian Blummenfelt (v3, Dec 3, 2026) and an earlier v3.1 energy-model application (Nov 23), plus a fact check. Agent reports, not measurements.
+- [[src-brownlee-key-points|Brownlee key-points cards (six PNG cards)]]: Six phone cards with 12 key points from 15 Alistair Brownlee interviews, 2011 to 2026, with S/E/I tags and N labels; approved and filed 2026-12-14.
+- [[src-brownlee-summary|Brownlee long summary (Physiology, two independent reviews, house style)]]: Physiology's long summary of 15 Alistair Brownlee podcast interviews, 2011 to 2026, with S/E/I tags and a separate evidence cross-check; approved by Gordo and filed 2026-12-14.
+- [[src-brownlee-podcasts|Brownlee podcast interviews (15 episodes, 2011 to 2026)]]: Episode list, codes, and transcript quality for the Alistair Brownlee podcast research: 15 English interviews, 2011 to 2026.
 - [[src-christensen-2025-ditlev|Christensen 2025, IJSPP: Ditlev race simulation]]: Peer-reviewed n=1 race-simulation study of Magnus Ditlev before Challenge Roth 2023.
 - [[src-couzens-madcrew-mets|Couzens on Blummenfelt METs (MADcrew forum and Table 10.4)]]: Alan Couzens's forum posts and book table on Blummenfelt's energy and on Gordo's versus KB's MET-hours. His claims, not wiki facts.
+- [[src-creatine-summary|Creatine research review (six podcast episodes tested against large studies)]]: The bot team's creatine review: six episodes with Scott Forbes, Eric Rawson, and Darren Candow, tested against the claim that creatine science is weaker and gains smaller than you think; graded with our evidence rule; 24-page reading copy, Dec 15, 2026; chosen for the public wiki 2026-12-16.
+- [[src-lorang-claims-vs-cohorts|Dan Lorang claims versus large studies (26 claims)]]: The bot team's check of 26 Dan Lorang claims against large cohort studies, pooled analyses, and consensus guidelines, graded with our evidence rule; folded into the approved summary's cross-check box.
+- [[src-lorang-summary|Dan Lorang long summary (Physiology, two independent reviews, house style)]]: Physiology's long summary of eight Dan Lorang podcast episodes (five English, three German), with S/E/I tags and a separate large-study cross-check; approved by Gordo and filed 2026-12-16.
+- [[src-lorang-podcasts|Dan Lorang podcast episodes (8 episodes, 2018 to 2025)]]: Episode list, codes, and transcript quality for the Dan Lorang podcast research: five English and three German episodes, 2018 to 2025.
 - [[src-dasa-2024-blummenfelt|Dasa et al. 2024: Blummenfelt training volume and TEE]]: Peer-reviewed DLW case study of Kristian Blummenfelt, 2020 to 2022. The paper reports no METs.
 - [[src-phys-ditlev-energy|Ditlev energy analysis (Physiology agent, Dec 4, 2026)]]: Physiology's reading of the Christensen PDF and its kJ-per-kilo conversions for Ditlev's simulations and an Ironman Florida 2026 estimate. Agent report, not a measurement.
 - [[src-energy-model-v3-1|Energy model v3.1 (Physiology agent)]]: Weekly energy burn from training physics calibrated to doubly labeled water; gap between model and DLW unresolved.
@@ -140,10 +154,13 @@ Free reference on endurance training and physiology by Gordo Byrn, with sources 
 - [[src-gw-health-and-heart|Gordo writing: heart health, illness, and extreme exercise]]: Posts on viral illness, athlete's heart, and camp risk.
 - [[src-gw-lmm-race-pace-posts-2026|Gordo writing: LMM race pace posts (Nov 30 and Dec 7, 2026)]]: Feel the Byrn serialization of LMM Ch8 Race Pace And Training Zones and Ch9 What Is Marathon Race Pace? (both full text).
 - [[src-gw-nutrition-and-weight|Gordo writing: nutrition, sports nutrition, and weight]]: Posts on fueling, energy availability, and weight.
+- [[src-gw-lmm-unforced-errors-2026|Gordo writing: Reducing Unforced Errors (Feel the Byrn, Dec 14, 2026)]]: LMM serialization post on the most common training mistakes: zone creep, dropping easy training, supplemental work done hard, depletion training, and chronic soreness (full text, free post).
 - [[src-gw-strength|Gordo writing: strength series (2023)]]: His 2023 strength series with John Hellemans; two posts read.
 - [[src-gw-norwegian-method|Gordo writing: the Norwegian method series (2023, 2026)]]: His Norwegian-method posts: the 2023 Hype Train article, and the 2026 series on Marius Bakken's book.
 - [[src-gw-zones-and-lactate|Gordo writing: zones, lactate, and heart rate (Feel the Byrn)]]: Posts read on zones, lactate, HRmax, and heart rate, 2023 to 2026, with what each says.
 - [[src-gw-podcast-interviews|Gordo's podcast interviews, 2005 to 2026 (research project)]]: Gordo's own podcast interviews as guest, 2005 to 2026: 35 episodes cited, with a cited long summary and topic cards, filed 2026-12-08.
+- [[src-heat-sauna-review|Heat and sauna review: trying to disprove two statements (bot team, final)]]: The bot team's heat training and sauna review, graded with our evidence rule: heat training and sauna statements both partly hold; the Finnish sauna cohort is well run but shows a link, not cause; approved by Gordo and filed 2026-12-16.
+- [[src-phys-intensity-and-health|Intensity and health: UK Biobank VILPA notes and near-HRmax cohort review (Physiology, Dec 9, 2026)]]: Physiology agent's two notes and reply card on whether any large cohort supports near-HRmax or maximal training for health or longevity. Agent report.
 - [[src-janssens-2026-exercise-bp-af|Janssens et al. 2026, Eur J Prev Cardiol: exercise blood pressure and AF]]: Peer-reviewed study of 178 endurance athletes finding no higher peak exercise systolic pressure in those with paroxysmal atrial fibrillation, despite a larger left atrium and slightly higher resting systolic pressure.
 - [[src-javed-2025-ventoux|Javed et al. 2025, Circ Cardiovasc Imaging: VENTOUX]]: Peer-reviewed study of ventricular arrhythmia and cardiac fibrosis in 106 veteran male endurance cyclists and triathletes with implantable loop recorders.
 - [[src-klaebo-key-points|Klæbo key-points sheet (Chart)]]: Chart's one-page Letter key-points sheet on Johannes Høsflot Klæbo, 10 panels from 10 interviews, 2023 to 2026; approved and filed 2026-12-08.
@@ -161,6 +178,9 @@ Free reference on endurance training and physiology by Gordo Byrn, with sources 
 - [[src-gw-posts-05|Posts batch 05: 2023-03 to 2023-08]]: Gordo's posts 2023-03 to 2023-08, digest-read; dated claims and where they landed in the wiki.
 - [[src-rsos-athletes-heart-2026|Real Science of Sport, The Athlete's Heart (Sept 22, 2026)]]: Mike Finch and Ross Tucker interview Dr Peter Swoboda about the VENTOUX veteran-athlete study, scarring, dangerous rhythms, and possible causes including exercise blood pressure.
 - [[src-rich-roll-713|Rich Roll Podcast #713 (Gordo Byrn, Oct 24, 2022)]]: Gordo on the 1,000-day plan, the 5:2 rule, small promises, Molina, and Nils van der Poel; his own spoken account.
+- [[src-gw-off-season-summary|The off-season: what Gordo's writing says (long-form summary)]]: Bot team long-form summary of the off-season in Gordo's own published writing (posts, books), with two independent reviews, Physiology notes, and house style; v2.7, Dec 2026.
+- [[src-gw-training-camps-summary|Training camps in Gordo's writing (long-form summary)]]: Bot team long-form summary of training camps in Gordo's published writing: purpose, volume, the mix of sports, length, intensity, recovery, Epic Camp, risks, fueling, and season placement; v1.5, Dec 2026.
+- [[src-evidence-rule|Why We Changed the Evidence Rule (bot team one-pager, Physiology-reviewed)]]: The one-pager that sets out our evidence rule (built by Gordo with the bot team, 2026-12-14; updated 2026-12-15): study-size floors by outcome type, the confidence interval test, labels for observational studies and pools, and the reasons.
 - [[src-zone-seminar-bek|Zone seminar with Bek Olimjon (Nov 15, 2026) and the Substack post]]: Gordo's seminar on training zones; summarized in his Nov 18, 2026 post 'Everything About Training Zones'.
 
 ## Other

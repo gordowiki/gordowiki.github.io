@@ -4,7 +4,7 @@ description: "Feel the Byrn serialization of LMM Ch8 Race Pace And Training Zone
 tags:
   - source
   - gordo-writing
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 **Source type:** `gordo-writing`. Two Feel the Byrn posts serializing [[book-low-mileage-marathoner]] Ch8 and Ch9.
 
@@ -52,4 +52,4 @@ Subtitle: Building, and quantifying, your fitness cushion. URL: https://feeltheb
 - This analysis framework is meant to build confidence for race day.
 
 ## Where it landed
-[[training-zones]], [[heart-rate-and-hrmax]], [[pacing-and-the-fitness-cushion]], [[book-low-mileage-marathoner]], [[core-pace]], [[eight-two-and-three-one-intervals]], [[lactate-testing]], [[gordo-test-data]]. New items 65 and 66 on [[contradictions-and-gaps]] came from the Nov 30 post: the simple-system HRmax caps versus the Nov 2026 seminar's beginner caps ([[src-zone-seminar-bek]]), and the Red anchor (recent 5K pace versus the 2023 best 6-minute pace or power, [[src-gw-zones-and-lactate]]). Item 66 was resolved 2026-12-07 (both Red anchors are valid). Item 65 remains open. The Dec 7 full text added the cushion-quantification method and did not open a new contradiction item.
+[[training-zones]], [[heart-rate-and-hrmax]], [[pacing-and-the-fitness-cushion]], [[book-low-mileage-marathoner]], [[core-pace]], [[eight-two-and-three-one-intervals]], [[lactate-testing]], [[gordo-test-data]]. New items 65 and 66 on [[contradictions-and-gaps]] came from the Nov 30 post: the simple-system HRmax caps versus the Nov 2026 seminar's beginner caps ([[src-zone-seminar-bek]]), and the Red anchor (recent 5K pace versus the 2023 best 6-minute pace or power, [[src-gw-zones-and-lactate]]). Item 66 was resolved 2026-12-07 (both Red anchors are valid). Item 65 was resolved 2026-12-12 (gordo-ruling: the post's caps are the main guidance, about 75% Green and about 85% Tempo, with the seminar's under 70% and under 80% as a beginner note). The Dec 7 full text added the cushion-quantification method and did not open a new contradiction item.

@@ -3,7 +3,7 @@ title: "VO2max and high-intensity training"
 description: "VO2 blocks, HIIT, and SIT; use Zone 5 when race goals and the current fitness profile call for it, not by athlete level."
 tags:
   - concept
-updated: 2026-12-05
+updated: 2026-12-14
 ---
 ## Gordo
 - VO2max measured 4.5 L in Helsinki (HRmax 160 bpm, 10.0 mmol), 4.65 L on Day 1,010; later 4.75 L at 11.0 mmol ([[book-how-to-train]], Ch17, ch20-21).
@@ -23,3 +23,6 @@ Almgren does little or no VO2 work in the marathon block and uses 5K-pace sessio
 ## Posts ingest, 2024 to 2026 (2026-12-05)
 - 2025: VO2 Max Workouts (May 2025): high-intensity training is costly; Julie Dibens's study-based protocol: Pmax test, alternate SIT and HIIT, at least six weeks ([Endurance Essentials archive](https://feelthebyrn.substack.com/archive)). Physics of Performance: absolute VO2max focus ([Endurance Essentials archive](https://feelthebyrn.substack.com/archive)). Mid-pack 70.3: "You do not need a VO2 Block or sustained Red Zone efforts" ([Endurance Essentials archive](https://feelthebyrn.substack.com/archive)). That line, and the later half-marathon 4x4 comment, are examples of a goals-versus-profile comparison, not a rule by athlete class (gordo-ruling, 2026-12-05).
 - 2026: "Excessive Red Zone training is responsible for a lot of screwed up seasons" (Using Zone 5, Apr 2026, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)).
+
+## Near-HRmax work and longevity (Physiology, 2026-12-09)
+- Asked whether strong science supports maximal training for health or longevity, Physiology found no large cohort that separates efforts near HRmax from ordinary vigorous work (about 6 METs); the 4x4 case is a surrogate chain (fitness predicts survival; small trials raise VO2max), and the one outcome trial, Generation 100 (1,567 adults aged 70 to 77), was not significant for HIIT versus control (HR 0.63, 0.33 to 1.20). Cooper Center runners (55,137) showed similar benefit at all speeds. Physiology's bottom line: "Some hard work helps" is well supported; "The hardest work helps most" is not ([[src-phys-intensity-and-health]], agent report). Agrees in direction with "Never Trade Volume For Intensity."

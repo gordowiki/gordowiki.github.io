@@ -3,7 +3,7 @@ title: "Energy turnover"
 description: "Gordo's central claim: total energy passing through the cells dominates protocol choice; plus the DLW and MET-hour checks."
 tags:
   - concept
-updated: 2026-12-05
+updated: 2026-12-14
 ---
 > [!note] Contains bot estimates
 > Some figures on this page come from AI-agent analysis and are labeled as estimates. They have not been independently verified.
@@ -27,3 +27,6 @@ Related: [[nutrition-and-fueling]], [[low-mileage-running]], [[performance-pyram
 ## Ditlev benchmark and Couzens levels (2026-12-05)
 - Christensen's Ditlev simulations are a published elite benchmark for sustained VO2 and economy over hours, not a weekly turnover total ([[src-christensen-2025-ditlev]]). Physiology's kJ-per-kilo reading, including an Ironman Florida 2026 estimate of about 432 kJ/kg above rest, is on [[src-phys-ditlev-energy]] (agent report).
 - Couzens reads the Dasa camp PAL figures as likely high for the full year and, using 1 kcal/kg per MET, places Gordo at the bottom of Level 5 and Blummenfelt at the bottom of Level 6 in Table 10.4 of *The Endurance Code* ([[src-couzens-madcrew-mets]]). Those are his claims. Physiology's v3 MET-hours for Blummenfelt, and the earlier finding that KB's camp DLW sits above reconstructed training physics (the opposite direction from Gordo's model-versus-DLW gap), are on [[src-phys-blummenfelt-met]].
+
+## 2026-12-14 restatement
+- "Easy training is the foundation because energy turnover is the primary driver of endurance adaptations" ([[src-gw-lmm-unforced-errors-2026]], 2026-12-14), in the context of not dropping easy sessions when busy or tired.

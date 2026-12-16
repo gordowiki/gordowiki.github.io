@@ -3,7 +3,7 @@ title: "Norwegian method"
 description: "Bakken's flat-week threshold method, Gordo's reading of it, and the Norwegian elite triathlon week."
 tags:
   - concept
-updated: 2026-12-06
+updated: 2026-12-16
 ---
 ## What it is (per Gordo's summaries)
 - [[marius-bakken]]'s book: running is muscularly limited and **muscle tone** (baseline tension at rest) is the key constraint; a flat week repeated about 40 times a year with three loading days, three easy days, one rest day; the X-day after the third loading day; Tempo-style interval blocks capped at the lower of 85% of HRmax and 3 mmol; easy days capped at 70% of HRmax ([[src-gw-norwegian-method]], 2026-04-20 and 2026-04-27).
@@ -22,3 +22,6 @@ He says it mirrors what he wrote with Hellemans three years earlier (dynamic loa
 - [[solveig-lovseth]]'s and [[kristian-blummenfelt]]'s own 2020 to 2026 podcasts, read for [[podcast-summaries|podcast summaries]], describe a similar week (easy Monday and Friday, threshold-led key sessions, high weekly hours). Those are the athletes' claims ([[src-blummenfelt-lovseth-summary]]), not a change to Gordo's earlier retelling above.
 
 Related: [[x-day-and-run-focus-week]], [[energy-turnover]], [[block-periodization]].
+
+## Arild Tveiten and Olav Aleksander Bu (podcast research, added 2026-12-16)
+- The two coaches behind Norwegian triathlon: a lot of easy volume kept absorbable, threshold near the maximal lactate steady state as the workhorse, and the athlete's feel ahead of data; Bu calls their Olympic-distance distribution "more like a pyramid than polarized" (TTS264 1:27:27) [E] ([[src-tveiten-bu-summary]]; [[arild-tveiten]], [[olav-aleksander-bu]]).

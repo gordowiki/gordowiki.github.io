@@ -3,7 +3,7 @@ title: "Strength training"
 description: "Everyone does at least a little gym work weekly from mid-teens; just get it done; winter strength blocks go Green Zone only."
 tags:
   - concept
-updated: 2026-12-06
+updated: 2026-12-16
 ---
 ## Gordo's position (gordo-writing)
 - Sequence: **gym strong, then sport-specific strong, then fit**; leg press pyramid 10/8/6/5/5; [[julie-dibens]] on high torque ([[book-how-to-train]], Ch10).
@@ -42,3 +42,7 @@ Related: [[injury-and-the-six-week-rule]], [[cross-training]].
 
 ## Posts ingest, 2024 to 2026 (2026-12-05)
 - 2025: six-month anabolic block from about August 2025; strength three times a week first thing (The Road To Nationals); 2026: 2 x 30 minutes a week heavy general strength kept strength all season ([[nationals-2026]], [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)). Work-capacity styles (CrossFit, Hyrox) differ from resistance training (Jan 2026, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)).
+
+## Added 2026-12-16
+- Creatine adds a small strength and lean-mass gain only alongside resistance training ([[src-creatine-summary]]).
+- Off-season strength in Gordo's writing: [[src-gw-off-season-summary]].

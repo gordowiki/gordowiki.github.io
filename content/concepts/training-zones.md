@@ -3,7 +3,7 @@ title: "Training zones"
 description: "Green, Tempo, and Red zones and the five-zone scale; how Gordo's zone grouping changed between 2023 and 2026."
 tags:
   - concept
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 > [!info] Simple HRmax caps (book numbers)
 > Without lactate testing: Green up to about 75% of HRmax and Tempo up to about 85% of HRmax. Beginners are safer starting lower: under about 70% of HRmax for Green and under about 80% for Tempo. When unsure, skew errors left (make mistakes on the easy side). These are caps, not targets, and heart rate at a given effort changes from day to day.
@@ -14,6 +14,7 @@ updated: 2026-12-07
 - Zones are dynamic and the five-zone scale comes from subjective perception, a chart by [[john-hellemans]] ([[book-from-lemon-to-legend]], Ch1 and Ch4). "Zones are a construct. You have to be specific about what you are trying to do" ([[src-gw-zones-and-lactate]], 2026-11-18).
 - Four domains: Moderate (Green), Heavy (Zone 3, 1 to 2 mmol above baseline), Severe (Zones 4 and 5), Extreme (Zones 6 and 7) ([[src-gw-zones-and-lactate]], 2026-03-30).
 - Most athletes set zones too high; beginners often cannot feel Zone 1 or 2 because they mistake the first lactate rise for the second threshold ([[src-gw-zones-and-lactate]], 2026-11-18).
+- **Simple HRmax caps without lactate testing (gordo-ruling, 2026-12-12):** about 75% of HRmax for Green and about 85% for Tempo as the main guidance ([[book-low-mileage-marathoner]], Ch8 prints 86%); beginners start under 70% and under 80% ([[src-zone-seminar-bek]]); skew errors left. Heat, hydration, and feeding move heart rate, so treat these as rough caps ([[heart-rate-and-hrmax]]; [[contradictions-and-gaps]] item 65).
 - Race pace is lower in the zones than athletes think. [[book-physics-of-performance]], Ch2, says marathon pace is a **Green Zone pace** for nearly everyone, "not Zone 3." **gordo-ruling, 2026-12-05:** the LMM Reality Check cushion should keep marathon pace towards the bottom of Zone 3. Flag the Physics "not Zone 3" line for revision. See [[reality-check-workout]].
 
 ## Other sources
@@ -53,5 +54,10 @@ Related: [[easy-training-and-zone-1]], [[threshold]], [[lactate-testing]], [[hea
 
 ## LMM race pace posts (2026-12-07)
 - **Nov 30, 2026 post** ([[src-gw-lmm-race-pace-posts-2026]], 2026-11-30, LMM Ch8): Green = Zones 1 and 2 (anchored to LT1), Tempo = Zone 3 (heart rate and lactate caps), Red = Zones 4 and 5 (pace-based), matching item 1's current book grouping. Simple system without lactate testing: Green up to 75% of HRmax, Tempo not more than 86% of HRmax, Red anchored to the average pace of a recent 5K race. Marathon feel moves Green to Tempo to Red, and nearly everyone ends up in heart rate Zone 3 while feeling Zones 1 and 2 for much of the race. "Many athletes overthink their zones."
-- The 75% and 86% caps differ from the beginner caps in the Nov 2026 seminar (under 70% and under 80%, [[src-zone-seminar-bek]]); see [[contradictions-and-gaps]] item 65 (open). The 5K Red anchor and the 2023 best 6-minute target are both valid (**gordo-ruling, 2026-12-07**, item 66).
+- The 75% and 86% caps differ from the beginner caps in the Nov 2026 seminar (under 70% and under 80%, [[src-zone-seminar-bek]]); **gordo-ruling, 2026-12-12** ([[contradictions-and-gaps]] item 65, resolved): use the book numbers as the main guidance, about 75% of HRmax for Green and about 85% for Tempo (the post prints 86%; 85% per the 2026-12-05 ruling on item 4). Beginners start under 70% and under 80%. Skew errors left: going too easy beats going too hard. These are rough guides, not exact cutoffs. The 5K Red anchor and the 2023 best 6-minute target are both valid (**gordo-ruling, 2026-12-07**, item 66).
 - **Dec 7, 2026 post** ([[src-gw-lmm-race-pace-posts-2026]], 2026-12-07, LMM Ch9, full text): cushion size at marathon pace is read from where data and feeling sit in the Nordic zones. Closer to the top of Zone 1 is a greater cushion (the ideal); closer to the top of Zone 3 is a smaller cushion; if marathon-pace intervals look or feel like Zone 4, the target is not on. In a 7 x 8/2 example, lactate fell from Zone 3 to Zone 2 and peak heart rate stayed inside Zone 2. The post's zone chart and tables are placeholders, so numeric zone values are not available.
+
+## Zone creep (LMM post, 2026-12-14)
+- Gordo names zone creep the first "unforced error": feeling good and pushing past your ceilings, which makes Easy Days harder than needed and turns Tempo Days into X-Days. One workout in the red is not a big deal; the risk is doing every session a bit too hard, at a cost of fatigue, chronic soreness, lower total volume, and reduced motivation ([[src-gw-lmm-unforced-errors-2026]], 2026-12-14).
+- His own caps in that post: Tempo soft cap 150 bpm, hard cap 152 bpm, from best-effort half-marathon 60-minute heart rate less 10 bpm; above 148 bpm he expects extended recovery. Treat these as his personal numbers, not targets for others (no false precision). His 2023 example cap was "Tempo under 148 bpm" ([[src-gw-zones-and-lactate]], 2023-11-02); see [[contradictions-and-gaps]] item 68.
+- Conditions move heart rate at a given pace: a humid, windy travel session ran 16 seconds per km faster than his home pace into the wind and heart rate came out 10 bpm higher than expected ([[src-gw-lmm-unforced-errors-2026]]). This matches the ruling that zone precision is an illusion.

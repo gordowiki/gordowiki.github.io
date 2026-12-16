@@ -3,7 +3,7 @@ title: "The 5:2 week and the basic week"
 description: "Five loading days and two off days; flat repeating week; the Forever Week test."
 tags:
   - protocol
-updated: 2026-12-05
+updated: 2026-12-14
 ---
 - **5:2 (Gordo, 2022):** five loading days, two days chilling; compress a modest week into five; 20 hours of training in five days as an example; the radical part is recovery, about 60 hours off ([[src-rich-roll-713]]).
 - **Modern basic week (Gordo, 2026):** every week has an endurance focus; duration, not intensity, flexes on the Flex Day; doubles throughout; easy means active; more easy days than you think ([[book-physics-of-performance]], Ch2). A novice version: something every day (mostly easy), a single peppy day, strength twice a week, quickness once a week.
@@ -27,3 +27,6 @@ Related: [[block-periodization]], [[norwegian-method]], [[recovery-and-rejuvenat
 ## Posts ingest, 2024 to 2026 (2026-12-05)
 - "Something every morning, and going long on the weekends"; "train like a low-volume elite"; hold the same slots every week (2024 and 2025, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)).
 - "Think you need one easy day? Take two" (2025, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)). 2026 Nationals week: two Tempo days, back-to-back easy days every week, half or more of days easy ([[nationals-2026]], [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)).
+
+## Fallback when sore (2026-12-14)
+- If you do not feel great for the first Tempo Day of the week, drop the X-Day and shift to a Basic Week limited to one or two Tempo Days ([[src-gw-lmm-unforced-errors-2026]], 2026-12-14).

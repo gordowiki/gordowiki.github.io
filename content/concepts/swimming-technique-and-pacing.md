@@ -3,7 +3,7 @@ title: "Swimming technique and pacing"
 description: "Swim Game, stroke flaws, benchmark sets, and why most adult swimmers swim too hard."
 tags:
   - concept
-updated: 2026-12-05
+updated: 2026-12-14
 ---
 - **Swim Game:** 10 weeks, 3 swims a week, cap 1,500 m for the first five weeks; cues relax, slow and deepen the breath, three-stroke breathing; fins or a pull buoy are fine ([[book-from-lemon-to-legend]], Ch7).
 - Flaws in order: over-kicking (point toes back), head position, elbow drop on entry, crossover pull, slipping out of the power phase; fixing them takes two to five years and millions of meters. "Our technique sets a hard ceiling on where our fitness can take us."
@@ -19,3 +19,6 @@ Related: [[training-zones]], [[cross-training]].
 
 ## Posts ingest, 2024 to 2026 (2026-12-05)
 - 2025: haven't swum that fast in 17 years (Dec 2025, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)). 2026: "You must swim more and more often"; "Swim squads are mostly plateaued, somewhat exhausted, people" (Breakthrough Swimming, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)); started swimming just before 30; always pace so you could speed up at the end (Advanced Swim Testing, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)).
+
+## 2026-12-14
+- Gordo eliminated his group (masters) swimming to adopt the LMM method, because group sessions drift into the Red Zone or sustained Tempo ([[src-gw-lmm-unforced-errors-2026]], 2026-12-14). See [[cross-training]].

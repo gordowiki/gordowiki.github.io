@@ -3,7 +3,7 @@ title: "HRmax and heart rate"
 description: "Why 220-minus-age fails, how Gordo tests HRmax, and his sport-specific HRmax values."
 tags:
   - concept
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 > [!info] Simple HRmax caps (book numbers)
 > Without lactate testing: Green up to about 75% of HRmax and Tempo up to about 85% of HRmax. Beginners are safer starting lower: under about 70% of HRmax for Green and under about 80% for Tempo. When unsure, skew errors left (make mistakes on the easy side). These are caps, not targets, and heart rate at a given effort changes from day to day.
@@ -14,7 +14,8 @@ updated: 2026-12-07
 - 220-minus-age is a population average from about 11 compilations (Haskell and Fox, 1970) and was never meant for individuals; the case of a 68-year-old with a calculated 152 and a true 182+ ([[john-hellemans]] in [[book-low-mileage-marathoner]], Appendix E; [[src-gw-zones-and-lactate]], 2024-05-02). Decline of about 1 bpm per year from age 30 is "commonly cited" there.
 - Field test: 4 to 6 minute hill, sprint at the end, read the monitor ([[john-hellemans]]); 6-minute uphill time trial for bike or run, 200 m max swim ([[book-from-lemon-to-legend]], Ch4). A slow ramp is a better feel test than an HRmax effort ([[src-zone-seminar-bek]]).
 - HR lags effort and feel; breathing responds first; HR alone says little without pace, effort, or lactate ([[src-zone-seminar-bek]]; [[src-gw-zones-and-lactate]], 2023-11-30).
-- Practical caps: Green about 65 to 75% of HRmax as a start (2023-10-30); easy under about 70%, Tempo under about 80% for beginners (2026-11-18); Tempo block cap about 85% of HRmax ([[src-gw-norwegian-method]]; [[book-low-mileage-marathoner]] has 86%). **gordo-ruling, 2026-12-05:** 85% is close enough. Zone precision is an illusion because heat, hydration, feeding status, and similar factors move heart rate at a given pace, power, or RPE. Treat the 1% gap as noise.
+- **Simple caps, main guidance (gordo-ruling, 2026-12-12):** about 75% of HRmax for Green and about 85% for Tempo, the book numbers ([[book-low-mileage-marathoner]], Ch8, which prints 86%; [[src-gw-lmm-race-pace-posts-2026]], 2026-11-30). **Beginner note:** under 70% and under 80% of HRmax are safer starting points ([[src-zone-seminar-bek]]). Skew errors left: go too easy rather than too hard. Item 65 on [[contradictions-and-gaps]].
+- Earlier practical caps: Green about 65 to 75% of HRmax as a start (2023-10-30); easy under about 70%, Tempo under about 80% for beginners (2026-11-18); Tempo block cap about 85% of HRmax ([[src-gw-norwegian-method]]; [[book-low-mileage-marathoner]] has 86%). **gordo-ruling, 2026-12-05:** 85% is close enough. Zone precision is an illusion because heat, hydration, feeding status, and similar factors move heart rate at a given pace, power, or RPE. Treat the 1% gap as noise.
 - Heart rates are used differently by situation: he keeps HR under 65% of HRmax when tired, and notes that HR rises with a viral infection ([[src-gw-health-and-heart]]).
 
 ## Other sources
@@ -40,4 +41,7 @@ All three agree that HR is context-dependent. HRmax values differ by sport, seas
 Heart rate at LT1 changes all the time, for everyone; it is not possible to cite a fixed number. The Day 141 figures of 106 bpm ([[book-how-to-train]], Ch2) and 103 bpm ([[src-gw-zones-and-lactate]], 2023-10-05) at 160 W are day-specific readings, not a conflict. HRmax values likewise vary by sport and date ([[gordo-test-data]]).
 
 ## LMM race pace post (2026-12-07)
-- Simple caps for readers without lactate testing: Green up to 75% of HRmax, Tempo not more than 86% of HRmax ([[src-gw-lmm-race-pace-posts-2026]], 2026-11-30). Same 86% as the LMM Ch8 cap ([[book-low-mileage-marathoner]]); item 4 already treats 85 versus 86% as noise. The seminar's beginner caps are lower (under 70% and under 80%, [[src-zone-seminar-bek]]); open as item 65 on [[contradictions-and-gaps]].
+- Simple caps for readers without lactate testing: Green up to 75% of HRmax, Tempo not more than 86% of HRmax ([[src-gw-lmm-race-pace-posts-2026]], 2026-11-30). Same 86% as the LMM Ch8 cap ([[book-low-mileage-marathoner]]); item 4 already treats 85 versus 86% as noise. The seminar's beginner caps are lower (under 70% and under 80%, [[src-zone-seminar-bek]]). **gordo-ruling, 2026-12-12** (item 65 on [[contradictions-and-gaps]], resolved): the book numbers are the main guidance (about 75% Green, about 85% Tempo), and the seminar's lower caps become the beginner note, with skew errors left.
+
+## Ceilings and zone creep (LMM post, 2026-12-14)
+- Gordo's Tempo ceiling method in practice: best-effort half-marathon 60-minute heart rate less 10 bpm gives his soft cap 150 bpm and hard cap 152 bpm; crossing 148 bpm likely extends his recovery. "A highly motivated athlete will be able to run 5-10 bpm above their ceilings without issue," which is why ceilings need discipline ([[src-gw-lmm-unforced-errors-2026]], 2026-12-14). See [[training-zones]], [[reality-check-workout]], and [[contradictions-and-gaps]] item 68.
