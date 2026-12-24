@@ -3,7 +3,7 @@ title: "HRV and daily readiness"
 description: "Dynamic loading, what Gordo trusts in HRV."
 tags:
   - concept
-updated: 2026-12-06
+updated: 2026-12-24
 ---
 ## Gordo
 - Dynamic loading: gather daily information with minimal hassle (resting HR, easy warm-up, mood, soreness, prior performances) and decide where to place load ([[src-gw-blocks-and-periodization]], 2023-04-13).
@@ -42,3 +42,7 @@ Dated evolution of Gordo's use of HRV and readiness metrics (`gordo-writing`):
 
 ## Heart-health podcasts on illness and traces (2026-12-05)
 **Not medical advice.** On [[src-msmrl-16]], [[guido-claessen]] and [[andre-la-gerche]] said not to train hard when frankly unwell, especially with a fever or a raised heart rate (01:08:50 to 01:15:34), which agrees in direction with Gordo's illness flags and with [[dirk-bockel]] on an elevated waking heart rate ([[src-msmrl-20]]). Claessen also said unexpected heart-rate peaks in training files, dismissed as artifacts, were more common in athletes who later had Holter-detected arrhythmias (00:36:03 to 00:39:20). That is a reason to inspect raw traces, already a theme of the Polar RR-missing-beats warning on this page, not an interpretation of Gordo's 2026 files. [[peter-swoboda]] likewise listed training while unwell as a theoretical myocarditis concern ([[src-rsos-athletes-heart-2026]]).
+
+See also: [[autonomic-exercise-profiles]], how the sympathetic and parasympathetic branches shape a healthy athlete's heart-rate response during exercise, as distinct from resting readiness readings (added 2026-12-19).
+
+See also: [[src-autonomic-balance-2026]], the bot team's December 24, 2026 summary of autonomic balance, the two exercise heart-rate profiles, and adrenaline sensitivity (added 2026-12-24).

@@ -3,7 +3,7 @@ title: "Masters and aging athletes"
 description: "How Gordo's advice for athletes over 45 developed: energy pool, strength, injury gaps, and the shift away from top-end work."
 tags:
   - concept
-updated: 2026-12-16
+updated: 2026-12-21
 ---
 Recurring topic in Gordo's writing from 2014 onward (`gordo-writing`).
 
@@ -25,3 +25,9 @@ Related: [[strength-training]], [[injury-and-the-six-week-rule]], [[recovery-and
 
 ## Dan Lorang (podcast research, approved 2026-12-16)
 - [[dan-lorang]], his own over-40 section: "The older we get the more we have to take care about recovery" (R25 S2); with work and family, disrupted sleep signals too much overall load (R25 S2 to S3). His professionals in their forties asked for the full program, and recovery, nutrition, and sleep mattered more (TTS417 51:08 to 53:48). He says this is experience, not data (TTS417 46:00) [E] ([[src-lorang-summary]], section 4.4). No large-cohort evidence in endurance athletes.
+
+## Endurance timescales review: masters athletes (bot team, Dec 2026)
+- From the bot team's Endurance Timescales review ([[src-endurance-timescales]], agent report):
+  - Across 30 studies (Montero and Lundby 2017, n = 299), red blood cell volume rose with training in adults under 60 (+81 mL) but not in those aged 60 and over.
+  - Lifelong endurance training preserves left ventricular compliance in masters athletes, whereas direct detraining data in masters athletes are scarce ([[contradictions-and-gaps]], item 92).
+  - Arrhythmia patterns appear to persist after retirement: among 185 endurance athletes aged 40 or older, AF was found in 32% of athletes versus 0% of controls, with no difference between lifelong and retired athletes (D'Ambrosio 2025).

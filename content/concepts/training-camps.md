@@ -3,7 +3,7 @@ title: "Training camps and the camp effect"
 description: "How Gordo structures camps and recovers from them."
 tags:
   - concept
-updated: 2026-12-16
+updated: 2026-12-21
 ---
 - Push volume or intensity at a camp, not both; if both, keep it to three or four days. Favorite camp: "ride lots", no main sets, other sports in maintenance ([[book-how-to-train]], Ch11).
 - **Training camp effect** (Day 773): with moderate intensity and full fueling the body performs better as a camp progresses; place key sessions and build two back-to-back easy days around them; strongest for working athletes with families because background stress drops.
@@ -24,3 +24,7 @@ updated: 2026-12-16
 - [[dan-lorang]]: for hobby cyclists, two (at most three) blocks of 10 to 14 days a year; on a 7-hour base, camp weeks of 15 to 18 hours in three-day groups with a rest or 30-minute spin day, for cycling only (OER2 28:17) [E]. In 2019 he warned triathletes that doubling volume at camp can end in illness and lose "nearly half of the effect" (TTS175 24:00). Much of a camp's benefit can be rest and no outside stress (OER2 48:33) ([[src-lorang-summary]]). No large-cohort evidence on short overload camps; see [[contradictions-and-gaps]] item 88.
 
 - Long-form summary of camps in Gordo's writing: [[src-gw-training-camps-summary]].
+
+## Traveling for sport (Gordo, Front door chat, 2026-12-20)
+- On 2026-12-20, Gordo noted that the biggest bang for the buck in traveling for sport is a training vacation where you can slot back into your normal week after 3 to 5 Easy Days, which for most people implies a 3- to 5-day bike-focused trip that is mainly Green Zone.
+- For athletes who are completely time-flexible, alternating between two dialed, low-friction locations makes sense; he used to mix heat, altitude, and seasons by moving between Christchurch, New Zealand, and Boulder, Colorado.

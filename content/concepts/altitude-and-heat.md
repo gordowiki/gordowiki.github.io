@@ -3,7 +3,7 @@ title: "Altitude and heat"
 description: "Heat acclimatization, camp altitude, and sea-level heat protocols."
 tags:
   - concept
-updated: 2026-12-16
+updated: 2026-12-21
 ---
 ## Almgren ([[src-almgren-summary]])
 - Camps at Sierra Nevada (about 2,300 m), St. Moritz, Flagstaff (about 2,000 m, ninth time) (OAB60).
@@ -36,3 +36,9 @@ Gordo's own altitude and heat protocols are not yet ingested; the 2023 altitude 
 
 ## Dan Lorang (podcast research, approved 2026-12-16)
 - [[dan-lorang]]: heat blocks of 3 to 4 weeks with about five 1-hour sessions a week (R25 S5), or 14 days on site taken easy before a hot race (BZ63 1:29:30); for the Kona 2023 build, indoor training plus a periodized after-session sauna or hot bath, "not every day"; overdoing it means "you can also cook your athletes" (TTS417 40:46 to 41:43) [E] ([[src-lorang-summary]], section 5.3). Altitude only for athletes who "have already a good level"; two weeks somewhere warm may make more sense (R25 S4) [E]. The after-session sauna and hot-bath part rests on small trials (low weight) ([[src-heat-sauna-review]]).
+
+## Hemoglobin mass retention after altitude (bot team, Dec 2026)
+- From the bot team's Endurance Timescales review ([[src-endurance-timescales]], agent report): hemoglobin mass gained at altitude fades quickly after descent (back near baseline within about 2 weeks after 28 days at 3,454 m, Siebenmann 2015, n = 9). After a 3-week altitude camp, elite cyclists back in usual training lost 3.3% of hemoglobin mass over 3.5 weeks, while those adding three weekly heat sessions held it (Rønnestad 2025, n = 18).
+
+## Gordo's Colorado altitude note (Front door chat, 2026-12-20)
+- Gordo noted in chat (2026-12-20) that he is looking at options for high-low and hot-cold training in Colorado, noting that Boulder is not quite high enough for long exposure to altitude.

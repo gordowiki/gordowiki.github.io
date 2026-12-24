@@ -21,7 +21,7 @@ He says it mirrors what he wrote with Hellemans three years earlier (dynamic loa
 - [[five-two-week-and-basic-week]] ties to [[nils-van-der-poel]]'s 5:2 pattern.
 - [[solveig-lovseth]]'s and [[kristian-blummenfelt]]'s own 2020 to 2026 podcasts, read for [[podcast-summaries|podcast summaries]], describe a similar week (easy Monday and Friday, threshold-led key sessions, high weekly hours). Those are the athletes' claims ([[src-blummenfelt-lovseth-summary]]), not a change to Gordo's earlier retelling above.
 
-Related: [[x-day-and-run-focus-week]], [[energy-turnover]], [[block-periodization]].
+Related: [[x-day-and-run-focus-week]], [[energy-turnover]], [[block-periodization]], [[autonomic-exercise-profiles]] (nervous system tone and the two exercise heart-rate profiles).
 
 ## Arild Tveiten and Olav Aleksander Bu (podcast research, added 2026-12-16)
 - The two coaches behind Norwegian triathlon: a lot of easy volume kept absorbable, threshold near the maximal lactate steady state as the workhorse, and the athlete's feel ahead of data; Bu calls their Olympic-distance distribution "more like a pyramid than polarized" (TTS264 1:27:27) [E] ([[src-tveiten-bu-summary]]; [[arild-tveiten]], [[olav-aleksander-bu]]).

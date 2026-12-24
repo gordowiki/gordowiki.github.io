@@ -3,7 +3,7 @@ title: "Recovery and rejuvenation"
 description: "Easy days, rejuvenation weeks, return from illness, off days, and 'three on, one off'."
 tags:
   - concept
-updated: 2026-12-16
+updated: 2026-12-21
 ---
 ## Gordo
 - Four of seven days easy and easy means active; each easy session should leave you better than you started; avoid needing a full week to recover from a Run-Focus Week ([[book-low-mileage-marathoner]], Ch2). Chapter 6: Recovery On Demand, including a rejuvenation week and return from illness.
@@ -29,3 +29,9 @@ Related: [[hrv-and-readiness]], [[sleep-and-stress]].
 
 ## Off-season long-form summary (added 2026-12-16)
 - The off-season in Gordo's published writing, with open items: [[src-gw-off-season-summary]].
+
+## Detraining and maintenance timescales (bot team, Dec 2026)
+- The bot team's Endurance Timescales review summarizes reversibility when training stops or drops ([[src-endurance-timescales]], agent report; most primary detraining studies have under 25 participants):
+  - Fast losses: plasma volume falls within days; after 2 to 4 weeks off, lower blood volume drives stroke volume down about 12% and accounts for most of the early VO2max decline (Coyle 1986, n = 8). Mitochondrial enzymes fall with a half-time around 12 days (citrate synthase down about 25% at 14 days), though long-trained athletes stay roughly 50% above sedentary controls at 84 days.
+  - VO2max drops about 4% at 14 days, 6% to 7% by 2 to 3 weeks, and about 16% by 56 days before stabilizing. Keeping intensity preserves VO2max when frequency or duration is cut, while endurance capacity (time to exhaustion) is sensitive to volume even when intensity is kept.
+  - Capillarization and heart cavity size persist longer than mitochondrial enzymes and wall thickness in long-trained athletes.

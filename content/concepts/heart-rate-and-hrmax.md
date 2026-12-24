@@ -3,7 +3,7 @@ title: "HRmax and heart rate"
 description: "Why 220-minus-age fails, how Gordo tests HRmax, and his sport-specific HRmax values."
 tags:
   - concept
-updated: 2026-12-14
+updated: 2026-12-24
 ---
 > [!info] Simple HRmax caps (book numbers)
 > Without lactate testing: Green up to about 75% of HRmax and Tempo up to about 85% of HRmax. Beginners are safer starting lower: under about 70% of HRmax for Green and under about 80% for Tempo. When unsure, skew errors left (make mistakes on the easy side). These are caps, not targets, and heart rate at a given effort changes from day to day.
@@ -45,3 +45,5 @@ Heart rate at LT1 changes all the time, for everyone; it is not possible to cite
 
 ## Ceilings and zone creep (LMM post, 2026-12-14)
 - Gordo's Tempo ceiling method in practice: best-effort half-marathon 60-minute heart rate less 10 bpm gives his soft cap 150 bpm and hard cap 152 bpm; crossing 148 bpm likely extends his recovery. "A highly motivated athlete will be able to run 5-10 bpm above their ceilings without issue," which is why ceilings need discipline ([[src-gw-lmm-unforced-errors-2026]], 2026-12-14). See [[training-zones]], [[reality-check-workout]], and [[contradictions-and-gaps]] item 68.
+
+See also: [[autonomic-exercise-profiles]] and [[src-autonomic-balance-2026]] (bot team, Dec 24, 2026), on how autonomic balance shapes HR response and on HRmax changes with training, tapering, and age (added 2026-12-24).

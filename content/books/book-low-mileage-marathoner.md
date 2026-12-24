@@ -14,7 +14,7 @@ updated: 2026-12-11
 ## Table of contents
 | No. | Chapter | Access | Related wiki pages |
 |---|---|---|---|
-| 1 | [Old-School Marathon Training Is High Risk](https://feelthebyrn.substack.com/p/the-low-mileage-marathoner-old-school) | Free sample | [[low-mileage-running]], [[norwegian-method]] |
+| 1 | [Old-School Marathon Training Is High Risk](https://feelthebyrn.substack.com/p/the-low-mileage-marathoner-old-school) |  | [[low-mileage-running]], [[norwegian-method]] |
 | 2 | [Easy Training & The X-Day](https://feelthebyrn.substack.com/p/the-low-mileage-marathoner-easy-training) |  | [[easy-training-and-zone-1]], [[x-day-and-run-focus-week]], [[five-two-week-and-basic-week]] |
 | 3 | [Staying Unbroken](https://feelthebyrn.substack.com/p/the-low-mileage-marathoner-staying) |  | [[fab-five-and-pt-feet]], [[injury-and-the-six-week-rule]], [[strength-training]] |
 | 4 | [Fueling The Burn](https://feelthebyrn.substack.com/p/the-low-mileage-marathoner-fueling) |  | [[nutrition-and-fueling]], [[energy-turnover]] |
@@ -23,7 +23,7 @@ updated: 2026-12-11
 | 7 | Reducing Unforced Errors *(coming)* |  | [[injury-and-the-six-week-rule]] |
 | 8 | [Race Pace And Training Zones](https://feelthebyrn.substack.com/p/the-low-mileage-marathoner-race-pace) | Free sample | [[training-zones]], [[threshold]], [[heart-rate-and-hrmax]] |
 | 9 | [What Is Marathon Race Pace?](https://feelthebyrn.substack.com/p/the-low-mileage-marathoner-what-is) |  | [[pacing-and-the-fitness-cushion]] |
-| 10 | General Preparation *(coming)* |  | [[double-threshold]], [[eight-two-and-three-one-intervals]], [[x-day-and-run-focus-week]] |
+| 10 | [General Preparation](https://feelthebyrn.substack.com/p/general-preparation-for-marathoners) |  | [[double-threshold]], [[eight-two-and-three-one-intervals]], [[x-day-and-run-focus-week]] |
 | 11 | Manipulating Mileage *(coming)* |  | [[long-runs]], [[low-mileage-running]] |
 | 12 | Specific Preparation *(coming)* |  |  |
 | 13 | Peaking And Race Week *(coming)* |  |  |

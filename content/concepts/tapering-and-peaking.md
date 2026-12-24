@@ -3,7 +3,7 @@ title: "Tapering and peaking"
 description: "Taper and race-week structure: Almgren's detailed cases, Gordo's Peak Like A Pro, and the Hansons simulator."
 tags:
   - concept
-updated: 2026-12-05
+updated: 2026-12-24
 ---
 ## Almgren (outside expert, [[src-almgren-summary]])
 - Peaking logic: ask which qualities you need on the day. For Tokyo he removed threshold; for a half marathon, threshold is decisive so he rebuilt it and kept volume high (ML240).
@@ -27,3 +27,5 @@ Related: [[reality-check-workout]], [[double-threshold]].
 ## Posts ingest, 2024 to 2026 (2026-12-05)
 - "To race well you need to peak, not taper"; "We are not tapering (i.e. slowing down)"; four easy days before race week, then priming (How To Win Nationals, 2026, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)).
 - Alternative tapers: speedy elites do more than he recommended for amateurs (Going Long Part Six, 2025, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)). Don't fatigue-load before travel (HTT Ch12, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)). Deep unload once a year (four weeks), shallow unload (two weeks) when stale (2025, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)); 10 to 14 day fatigue washout (Jan 2026, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)).
+
+See also: [[src-autonomic-balance-2026]] (bot team, Dec 24, 2026): in small studies, blunted adrenaline responses and HRV changes from heavy training or overreaching reversed after tapers of about 1 to 2 weeks (added 2026-12-24).

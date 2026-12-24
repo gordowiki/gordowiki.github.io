@@ -3,7 +3,7 @@ title: "What Constitutes Good Evidence"
 description: "Plain-English guide to our evidence rule, built by Gordo with the bot team: how big a study needs to be, why the range of likely results matters more than headcount, how studies that only show a link are labeled, and the S, E, and I tags."
 tags:
   - concept
-updated: 2026-12-16
+updated: 2026-12-21
 ---
 Every research summary in this wiki grades its claims with **our evidence rule**, built by Gordo with the bot team in December 2026 ([[src-evidence-rule]]). This page explains it in plain English. The short version: we trust a result when enough people (or enough events) were studied to pin the answer down, when the range of likely results points clearly one way, and when the design can actually show cause and effect. When the evidence isn't there, we say "we don't know."
 
@@ -88,3 +88,6 @@ Podcasts and articles are full of personal experience and coaching rules of thum
 Much of endurance training is studied only in small groups, often of young men. When no large study exists we say "no large-cohort evidence" or "we don't know," and we say when most of a topic's research is small studies. Expressing doubt is better than false confidence.
 
 Related: [[src-heat-sauna-review]], [[dan-lorang]], [[podcast-summaries|podcast summaries]], [[contradictions-and-gaps]].
+
+## Companion guide: judging statistical power (Dec 2026)
+- For a step-by-step guide to checking whether a study was big enough for its target effect size (minimum detectable effect, Type I and Type II error, Type M winner's curse, and Type S sign error), see [[src-statistical-power-guide]].

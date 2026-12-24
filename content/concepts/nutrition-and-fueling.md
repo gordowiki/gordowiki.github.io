@@ -3,7 +3,7 @@ title: "Nutrition and fueling"
 description: "Fueling scales with the energy cost of the session, not its zone, and with athlete level on easy days; race fueling versus Almgren and Bockel."
 tags:
   - concept
-updated: 2026-12-16
+updated: 2026-12-21
 ---
 ## Gordo's position (gordo-writing)
 - Fuel follows energy cost: at about 78 kg and 240 W he burns about 1,000 kcal per hour with HR in the low 130s, and fat oxidation falls beyond that; Green Zone sessions need little sports nutrition; Zone 3 is costly because fat oxidation is reduced ([[src-gw-nutrition-and-weight]], 2026-03-09).
@@ -51,3 +51,6 @@ Related: [[energy-turnover]], [[training-weight-and-body-composition]], [[supple
 
 ## Dan Lorang (podcast research, approved 2026-12-16)
 - [[dan-lorang]]: fasted training for age groupers only if built slowly, never for hard sessions or 3-hour rides (TT1 34:09 to 35:48); pros use "Low-Carb" not "No Carb" (TT1 36:07); practice 80 g of carbohydrate an hour for races (OER2 55:56) [E] ([[src-lorang-summary]], section 5.7). Gordo's position differs on depletion work; see [[contradictions-and-gaps]] item 89.
+
+## Run-Focus Week fueling (LMM post, 2026-12-21)
+- On the evening of a double Tempo Day in his Run-Focus Week, Gordo had "fully fueled across the day." A baseline lactate under 1 mmol before that evening session could be a sign of depletion from earlier training. He recalls that his burn rate is about 1,200 kcal per hour at marathon race pace. On the second Tempo Day, baseline lactate was elevated again in the evening, "perhaps from fully fueling across the day" ([[src-gw-lmm-general-prep-2026]]). Consistent with fully fueling Tempo and X-Days (2026-12-14, above).

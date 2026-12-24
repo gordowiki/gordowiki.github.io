@@ -3,7 +3,7 @@ title: "Contradictions, tensions, and gaps"
 description: "Explicit list of conflicting claims inside Gordo's writing, between Gordo and other sources, and between agents; plus ingest gaps."
 tags:
   - overview
-updated: 2026-12-16
+updated: 2026-12-21
 ---
 Status key: **conflict** (statements cannot both be true), **evolution** (his view changed), **context** (differs by context, not necessarily wrong), **unverified**, **resolved** (gordo-ruling with a date).
 
@@ -152,3 +152,7 @@ Overlaps, not repeated here: the off-season "Unloads" line ("only one true unloa
 89. **Lorang's low-carbohydrate sessions versus Gordo's "depletion training does not work" (noted; wiki stance is Gordo's view).** Lorang allows slowly built fasted work for age groupers (never hard sessions or 3-hour rides) and expert-planned low-carbohydrate sessions in the economization phase (TT1 34:09 to 37:24; TTS175 1:30:50 to 1:33:51) ([[src-lorang-summary]], section 5.7). Gordo's Dec 14, 2026 post says depletion training does not work and hard days are fully fueled (item 70). A pool of nine training studies found no overall performance effect of periodized carbohydrate restriction (N not stated; low weight). Shown as Lorang's view, not a split decision.
 90. **Lorang's polarized first step versus skew errors left (noted; wiki stance is Gordo's view).** For a hobby cyclist on about 7 hours a week, Lorang proposes a polarized 6 to 8 weeks with VO2max sessions (OER2), which Physiology notes is a heavy hard-session share for time-crunched amateurs; he also warns against little volume and a lot of intensity (BZ63) ([[src-lorang-summary]], sections 6 and 8). Gordo's rules: skew errors left and never trade volume for intensity (schema rulings, 2026-12-05). Shown as Lorang's view.
 91. **Heat and sauna gaps (gap; open).** Nearly all heat and sauna samples are mostly or only men (women about 9% in the heat pools); the Finnish sauna death result has no independent repeat; no study measured the rate of harm from sauna in healthy adults; no trial tests Mujika's full three-phase heat schedule ([[src-heat-sauna-review]]). We don't know how the findings carry over to women.
+
+## P. Weekly ingest: Endurance Timescales (2026-12-21)
+
+92. **Endurance timescales evidence gaps (gap; open).** Most primary detraining, retraining, durability, economy-detraining, and masters-detraining studies have under 25 participants or are single-athlete case studies; the detraining time course for left ventricular compliance in athletes is unknown ([[src-endurance-timescales]]).

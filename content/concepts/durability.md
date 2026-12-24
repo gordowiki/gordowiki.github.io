@@ -3,7 +3,7 @@ title: "Durability"
 description: "The ability to hold performance parameters over prolonged exercise; Gordo's depth idea and run-durability methods."
 tags:
   - concept
-updated: 2026-12-05
+updated: 2026-12-21
 ---
 ## Definition used in the wiki
 "The time of onset and magnitude of deterioration of physiological performance parameters over time during prolonged exercise" (Maunder and Seiler wording, quoted by Gordo in [[src-gw-durability-and-running]], 2022-12-05 and 2023-11-16).
@@ -31,3 +31,9 @@ Gordo (volume and Green Zone depth) and Almgren (long hard runs, added in 2026) 
 ## Posts ingest, 2010 to 2024 (2026-12-05)
 - Elites can recover while training; amateurs can't (Hellemans, 2023-01-23, [[src-gw-posts-04]]). Green Zone run durability test: run-bike-run with two easy-pace hours; end-of-hour heart rate within 3 to 8 bpm of the first lap's max (2024-04-04 and 2024-04-08, [Endurance Essentials archive](https://feelthebyrn.substack.com/archive)).
 - "Racing long gets easier the faster you go" (Ultraman Training Day, [[src-gw-posts-04]]).
+
+## Endurance timescales review (bot team, Dec 2026)
+- The bot team's Endurance Timescales review summarizes the 2021 to 2026 durability (physiological resilience) literature ([[src-endurance-timescales]], agent report):
+  - Defined as how well physiology holds up during prolonged exercise (Maunder, Seiler, and Mildenhall 2021) and added to the classic endurance performance model by Jones and Kirby (2025).
+  - Build timescale: about 8 to 10 weeks in small trials (Matomäki 2023, n = 35 sedentary/recreational cyclists; Zanini 2025, n = 28 well-trained male runners adding twice-weekly strength and plyometrics improved 90-minute running economy by 2.1% and fatigued time to exhaustion by 35%). Regular long runs were associated with smaller 90-minute oxygen-cost drift (3.1% vs 6.0%, Zanini 2026, two groups of 13).
+  - Detraining data for durability are thin; read timeframes as directional ranges ([[contradictions-and-gaps]], item 92).
