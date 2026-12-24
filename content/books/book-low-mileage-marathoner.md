@@ -20,7 +20,7 @@ updated: 2026-12-11
 | 4 | [Fueling The Burn](https://feelthebyrn.substack.com/p/the-low-mileage-marathoner-fueling) |  | [[nutrition-and-fueling]], [[energy-turnover]] |
 | 5 | [Using Races For Specific Preparation](https://feelthebyrn.substack.com/p/the-low-mileage-marathoner-using) |  | [[reality-check-workout]], [[tapering-and-peaking]] |
 | 6 | [Recovery On Demand](https://feelthebyrn.substack.com/p/the-low-mileage-marathoner-recovery) | Free sample | [[recovery-and-rejuvenation]] |
-| 7 | Reducing Unforced Errors *(coming)* |  | [[injury-and-the-six-week-rule]] |
+| 7 | [Reducing Unforced Errors](https://feelthebyrn.substack.com/p/reducing-unforced-errors) | Free sample | [[injury-and-the-six-week-rule]] |
 | 8 | [Race Pace And Training Zones](https://feelthebyrn.substack.com/p/the-low-mileage-marathoner-race-pace) | Free sample | [[training-zones]], [[threshold]], [[heart-rate-and-hrmax]] |
 | 9 | [What Is Marathon Race Pace?](https://feelthebyrn.substack.com/p/the-low-mileage-marathoner-what-is) |  | [[pacing-and-the-fitness-cushion]] |
 | 10 | [General Preparation](https://feelthebyrn.substack.com/p/general-preparation-for-marathoners) |  | [[double-threshold]], [[eight-two-and-three-one-intervals]], [[x-day-and-run-focus-week]] |
