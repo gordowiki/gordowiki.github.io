@@ -188,5 +188,8 @@ Free reference on endurance training and physiology by Gordo Byrn, with sources 
 - [[src-evidence-rule|Why We Changed the Evidence Rule (bot team one-pager, Physiology-reviewed)]]: The one-pager that sets out our evidence rule (built by Gordo with the bot team, 2026-12-14; updated 2026-12-15): study-size floors by outcome type, the confidence interval test, labels for observational studies and pools, and the reasons.
 - [[src-zone-seminar-bek|Zone seminar with Bek Olimjon (Nov 15, 2026) and the Substack post]]: Gordo's seminar on training zones; summarized in his Nov 18, 2026 post 'Everything About Training Zones'.
 
+## Bot Skills & Tools
+- [[bot-skills/index|Bot Skills & Tools]]: Shareable guides to how Gordo Byrn's bot team does research, writing, cards, bot operations, and travel, finance, and property tasks.
+
 ## Other
 - [[suggest-a-topic-or-ask|Suggest a topic or ask a question]]: How to send corrections, questions, or topic requests.
