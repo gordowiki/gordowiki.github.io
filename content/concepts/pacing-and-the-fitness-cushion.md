@@ -3,9 +3,9 @@ title: "Pacing and the fitness cushion"
 description: "Core Pace, the cushion, and race pacing; Gordo's lessons from Roth."
 tags:
   - concept
-updated: 2026-12-07
+updated: 2026-12-30
 ---
-- **Core Pace** is the validated race pace used in specific work; his marathon pace in the LMM is 14.1 kph (8.8 mph), "2:58 marathon pace"; in the July 2025 review Core Pace was 4:08 per km (about 14.5 kph, which he called 70.3 pace at altitude) ([[book-low-mileage-marathoner]]; [[src-gw-epic-camps-and-seasons]], 2025-07-24). It must be re-established every year.
+- **Core Pace** is the validated race pace used in specific work; his marathon pace in the LMM is 14.1 kph (8.8 mph), "2:59:33 marathon pace"; in the July 2025 review Core Pace was 4:08 per km (about 14.5 kph, which he called 70.3 pace at altitude) ([[book-low-mileage-marathoner]]; [[src-gw-epic-camps-and-seasons]], 2025-07-24). It must be re-established every year.
 - **Fitness cushion** ([[book-low-mileage-marathoner]], Ch9): the workout heart rate ceiling sits 10 bpm below the highest 60-minute average from a best-effort half marathon; with a half marathon HR of 161 the ceiling is 151 ([[reality-check-workout]]). "The game you want to play is running marathon pace with as low a heart rate as possible."
 - Roth 2025 pacing errors: started too fast; the marathon's first 10 km were at about 4:04 to 4:20 per km and the half splits were 1:29:59 and 1:43:39 ([[book-how-to-train]], Ch21).
 - Skew errors left (undershoot) and Always Finish Strong ([[book-from-lemon-to-legend]], Ch4). **gordo-ruling, 2026-12-05:** always tell readers that errors should be skewed left: go too easy, do a little less, and be careful with pace targets. The goal is consistency, not intensity; it is a lifelong game, and performance comes across years, not single workouts. **Also (same date):** the Reality Check cushion should keep marathon pace towards the bottom of Zone 3 ([[reality-check-workout]]).

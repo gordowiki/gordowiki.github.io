@@ -3,7 +3,7 @@ title: "The Low-Mileage Marathoner (Gordo Byrn, 2026)"
 description: "Free book page: table of contents, a short explainer, and links to the chapters already published on Endurance Essentials."
 tags:
   - book
-updated: 2026-12-11
+updated: 2026-12-30
 ---
 *The Low-Mileage Marathoner* is Gordo's marathon training book, built on easy training, the X-Day, Core Pace, and the Reality Check Workout. The book is not on Amazon yet. The chapters are being published on Endurance Essentials, so the links below go there; chapters not yet published are marked "coming" and are not linked.
 
@@ -23,11 +23,11 @@ updated: 2026-12-11
 | 7 | [Reducing Unforced Errors](https://feelthebyrn.substack.com/p/reducing-unforced-errors) | Free sample | [[injury-and-the-six-week-rule]] |
 | 8 | [Race Pace And Training Zones](https://feelthebyrn.substack.com/p/the-low-mileage-marathoner-race-pace) | Free sample | [[training-zones]], [[threshold]], [[heart-rate-and-hrmax]] |
 | 9 | [What Is Marathon Race Pace?](https://feelthebyrn.substack.com/p/the-low-mileage-marathoner-what-is) |  | [[pacing-and-the-fitness-cushion]] |
-| 10 | [General Preparation](https://feelthebyrn.substack.com/p/general-preparation-for-marathoners) |  | [[double-threshold]], [[eight-two-and-three-one-intervals]], [[x-day-and-run-focus-week]] |
-| 11 | Manipulating Mileage *(coming)* |  | [[long-runs]], [[low-mileage-running]] |
-| 12 | Specific Preparation *(coming)* |  |  |
-| 13 | Peaking And Race Week *(coming)* |  |  |
-| 14 | Getting Started *(coming)* |  |  |
+| 10 | Getting Started *(coming)* |  | [[frequency-runs]] |
+| 11 | [General Preparation](https://feelthebyrn.substack.com/p/general-preparation-for-marathoners) |  | [[double-threshold]], [[eight-two-and-three-one-intervals]], [[x-day-and-run-focus-week]] |
+| 12 | [Manipulating Mileage](https://feelthebyrn.substack.com/p/manipulating-mileage) | Free sample | [[x-day-and-run-focus-week]], [[cross-training]], [[injury-and-the-six-week-rule]] |
+| 13 | Specific Preparation *(coming)* |  |  |
+| 14 | Peaking And Race Week *(coming)* |  |  |
 
 ## Appendices
 | No. | Appendix | Access | Related wiki pages |
@@ -38,4 +38,4 @@ updated: 2026-12-11
 | D | Half Marathon Racing: [When Things Go Wrong (Race Analysis)](https://feelthebyrn.substack.com/p/race-analysis) and [When Things Go Right (Half Marathon Racing)](https://feelthebyrn.substack.com/p/half-marathon-racing) | | |
 | E | [Doc Hellemans on HRmax Testing](https://feelthebyrn.substack.com/p/doc-hellemans-on-max-heart-rate-testing) | | |
 
-Chapters 12 (Specific Preparation) and 13 (Peaking and Race Week) are still being written.
+Chapters 13 (Specific Preparation) and 14 (Peaking and Race Week) are still being written.

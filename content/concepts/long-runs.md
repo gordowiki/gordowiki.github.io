@@ -3,10 +3,10 @@ title: "Long runs"
 description: "Whether and how to run long: Gordo's duration-based progression versus Almgren's base-only and marathon-block long runs."
 tags:
   - concept
-updated: 2026-12-05
+updated: 2026-12-28
 ---
 ## Gordo
-- Progression: add 15 minutes to one weekly run, twice, back off a week, twice, back off, in six-week cycles until the longest run reaches 90 minutes; the stimulus is duration, not pace ([[book-low-mileage-marathoner]], Ch11).
+- Progression: add 15 minutes to one weekly run, twice, back off a week, twice, back off, in six-week cycles until the longest run reaches 90 minutes; the stimulus is duration, not pace ([[book-low-mileage-marathoner]], App. A).
 - In July 2025 his review said to "continue with long runs to boost durability" from August ([[src-gw-durability-and-running]]). In 2026 the LMM puts the base-period weight on doubles and a Run-Focus Week ([[x-day-and-run-focus-week]]). **gordo-ruling, 2026-12-05:** longer, more continuous runs will be used in the specific preparation for the marathon; that LMM chapter is not written yet. Not abandoned.
 - Hilly long run is the X-Day target: 90 to 120 minutes in the hills then 10 km including 5 x 8/2 at marathon pace ([[book-low-mileage-marathoner]], Ch2).
 
@@ -27,3 +27,6 @@ Related: [[durability]], [[low-mileage-running]], [[frequency-runs]].
 
 ## Posts ingest, 2010 to 2024 (2026-12-05)
 - Building Your Long Run (2023-03-20): most runners are peripherally limited, so build frequency first; stop on unusual tightness; "triathletes are always running tired" ([[src-gw-posts-05]]). Long session as a run at the end of a bike (2023-03-23).
+
+## First 70.3 guide (bot team, 2026-12-25; agent report)
+- The bot team's "Your First 70.3" guide ([[src-first-70-3-college-guide]]) progresses the long run to 120 minutes of total running: split 60/60 across 2 days, then same-day doubles split 90/30, then 120 minutes continuously by 2 to 3 weeks out; from 10 days out, protect the legs.

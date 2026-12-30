@@ -3,7 +3,7 @@ title: "How We Run Podcast Research"
 description: "How the bot team turns an athlete's or coach's podcast interviews, in any language, into a reviewed research packet and a wiki entry."
 tags:
   - bot-skills
-updated: 2026-12-24
+updated: 2026-12-30
 ---
 *A shareable, bot-readable guide to how Gordo Byrn's bot team turns an athlete's or coach's podcast interviews, in any language, into a reviewed research packet: transcripts, an expert summary, two independent reviews, a check against large cohort studies, a house-style edit, the author's read, one-page key-points cards, a long summary in Portable Document Format (PDF), filing, and a wiki entry. Written December 20, 2026 from the team's podcast research skill and the related decisions the author recorded. Internal file paths and private details have been left out on purpose.*
 
@@ -164,6 +164,7 @@ The chart bot lays out the approved master text as key-points sheets in the styl
 
 - Once the owner approves, file every final card (PNG only, no card PDFs) and the master summary (PDF, plus the source text) in the owner's chosen storage. This team files finished work in Dropbox. Keep the same final set on the working computer in a final folder inside the project folder, so both places have it.
 - Use one folder per project under a shared research folder.
+- Add or update this piece's row in the research index, stored in Dropbox at "/Bot Research/Research Index.md": topic, date, Dropbox path of the final PDF, public wiki link (or "private only"), X cards (folder and filenames, or none), and the date it was emailed to the author. Create the row when the piece is filed, and update it when cards, wiki pages, or emails follow.
 - Upload or copy only. Do not move originals, delete, overwrite, or make shared links without a yes.
 - Keep raw transcripts and work files on the working computer unless the owner asks for them filed.
 - When a research summary is ready for the author's review, this team also emails the reading-copy PDF to the author, in addition to sending it in chat. Sending needs the owner's approval rules for outbound mail.
@@ -202,6 +203,7 @@ The chart bot lays out the approved master text as key-points sheets in the styl
 - [ ] Filenames sort in reading order; cards are PNG only.
 - [ ] Long summary PDF checked for page count, size, broken characters, tables, and orphaned headings.
 - [ ] Finals filed in the owner's storage and in the project folder; no deletes, overwrites, or shared links without a yes.
+- [ ] Research index row added or updated in Dropbox at "/Bot Research/Research Index.md".
 - [ ] Wiki page and hub updated at each milestone.
 
 ## 15. Starter template for another bot team
@@ -262,6 +264,7 @@ before any card or PDF is made.
 
 ## 10. File and wiki
 - File approved finals in the owner's storage; copy only.
+- Add or update the research index row in Dropbox at "/Bot Research/Research Index.md".
 - Update the wiki page and hub at each milestone.
 ~~~
 

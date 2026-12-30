@@ -1,12 +1,12 @@
 ---
 title: "Gordo writing: General Preparation for Marathoners (Feel the Byrn, Dec 21, 2026)"
-description: "LMM serialization post on managing the Run-Focus Week during general preparation (full text; serializes LMM Ch10)."
+description: "LMM serialization post on managing the Run-Focus Week during general preparation (full text; serializes LMM Ch11)."
 tags:
   - source
   - gordo-writing
-updated: 2026-12-21
+updated: 2026-12-30
 ---
-**Source type:** `gordo-writing`. Feel the Byrn (Endurance Essentials) post, Monday 2026-12-21 (published 5:01 AM MST), subtitle "More on the Run-Focus Week." **Status: full text** (the earlier partial read of the free opening was completed on 2026-12-21 from a signed-in browser capture). Part of the [[book-low-mileage-marathoner]] serialization; the text is LMM Ch10, "General Preparation," with small wording differences. URL: https://feelthebyrn.substack.com/p/general-preparation-for-marathoners.
+**Source type:** `gordo-writing`. Feel the Byrn (Endurance Essentials) post, Monday 2026-12-21 (published 5:01 AM MST), subtitle "More on the Run-Focus Week." **Status: full text** (the earlier partial read of the free opening was completed on 2026-12-21 from a signed-in browser capture). Part of the [[book-low-mileage-marathoner]] serialization; the text is LMM Ch11, "General Preparation," with small wording differences. URL: https://feelthebyrn.substack.com/p/general-preparation-for-marathoners.
 
 | Date | Slug | Depth read |
 |---|---|---|
@@ -38,7 +38,7 @@ updated: 2026-12-21
 - **X-Day morning:** a slow long run at low heart rate, so as not to ruin a later session. He then rode the indoor trainer for 30 minutes to prepare his legs for the evening tempo session, which went well.
 - **Closing point:** none of the sessions were as hard as he could have gone. He is conservative enough that an exercise physiologist might dispute calling some intervals Tempo, "and that is the point." Run-Focus Weeks stack volume and marathon-specific intervals: "Fitness comes from stacking our weeks, not from any one session."
 
-## Embedded figures (contents read from the matching LMM Ch10 book figures, pages 58 to 65)
+## Embedded figures (contents read from the matching LMM Ch11 book figures, pages 58 to 65)
 The post's image captions match the book's figure captions, except the X-Day long run: the post caption is "Long run on the morning of the X-Day: slow pace, low heart rate," and the book caption is "A slow pace and low heart rate are used to protect the rest of the day." The figure contents below are from the book PDF; the post images themselves were not separately checked.
 - **Week chart (hills-and-mileage X-Day):** days run Easy, Easy, Tempo, Easy, Tempo, Easy, X-Day.
   - Easy 1: swim endurance, bike easy, strength.

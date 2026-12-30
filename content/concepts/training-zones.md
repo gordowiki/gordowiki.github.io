@@ -3,7 +3,7 @@ title: "Training zones"
 description: "Green, Tempo, and Red zones and the five-zone scale; how Gordo's zone grouping changed between 2023 and 2026."
 tags:
   - concept
-updated: 2026-12-14
+updated: 2026-12-28
 ---
 > [!info] Simple HRmax caps (book numbers)
 > Without lactate testing: Green up to about 75% of HRmax and Tempo up to about 85% of HRmax. Beginners are safer starting lower: under about 70% of HRmax for Green and under about 80% for Tempo. When unsure, skew errors left (make mistakes on the easy side). These are caps, not targets, and heart rate at a given effort changes from day to day.
@@ -63,3 +63,7 @@ Related: [[easy-training-and-zone-1]], [[threshold]], [[lactate-testing]], [[hea
 - Conditions move heart rate at a given pace: a humid, windy travel session ran 16 seconds per km faster than his home pace into the wind and heart rate came out 10 bpm higher than expected ([[src-gw-lmm-unforced-errors-2026]]). This matches the ruling that zone precision is an illusion.
 
 See also: [[autonomic-exercise-profiles]], two healthy exercise heart-rate profiles (strong sympathetic drive and strong vagal brake) and why heart rate can read differently across athletes at the same effort (added 2026-12-19).
+
+## A beginner's first 70.3 (2026-12-25)
+- **Gordo's view** (Gordo, chat statement 2026-12-25, recorded in bot memory): for a beginner's first 70.3, anchor zones on Green, Tempo, and Red; beginners will race nearly all Green for this distance; and use run-walk ([[run-walk]]).
+- **Guide (agent report):** "Your First 70.3," a guide for the beginner, college-aged triathlete written by the bot team ([[src-first-70-3-college-guide]]), uses the same three zones and says a beginner racing a first 70.3 "will race nearly all of it in the Green Zone." Without lactate testing it gives Green up to about 75% of HRmax and Tempo not more than about 85%, with beginners starting under 70% and under 80%, treated as rough caps. That matches the item 65 ruling (book numbers as main guidance, beginner note to start under 70% and under 80%, skew errors left) ([[contradictions-and-gaps]]). The guide also says to ride nearly all of the bike in Green and, for a beginner, to keep the first three 5 km run segments Green, building toward Tempo at the finish if feeling good. These are the guide's claims, not Gordo's statements.

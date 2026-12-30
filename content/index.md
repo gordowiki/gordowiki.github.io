@@ -154,9 +154,10 @@ Free reference on endurance training and physiology by Gordo Byrn, with sources 
 - [[src-gw-blocks-and-periodization|Gordo writing: block periodization, the Physics of Performance series, and long-term planning]]: Posts on blocks, VO2 blocks, the pyramid, and compounding work.
 - [[src-gw-durability-and-running|Gordo writing: durability, running, and the Low-Mileage Marathoner series]]: Run durability posts; the LMM series posts exist in the corpus and mirror the book.
 - [[src-gw-epic-camps-and-seasons|Gordo writing: Epic Camp diaries and season reviews (gordobyrn Substack)]]: Epic Camp Alpe d'Huez 2024, Epic Italy 2026, and the 2024/25 season review; 11 of 69 posts read.
-- [[src-gw-lmm-general-prep-2026|Gordo writing: General Preparation for Marathoners (Feel the Byrn, Dec 21, 2026)]]: LMM serialization post on managing the Run-Focus Week during general preparation (full text; serializes LMM Ch10).
+- [[src-gw-lmm-general-prep-2026|Gordo writing: General Preparation for Marathoners (Feel the Byrn, Dec 21, 2026)]]: LMM serialization post on managing the Run-Focus Week during general preparation (full text; serializes LMM Ch11).
 - [[src-gw-health-and-heart|Gordo writing: heart health, illness, and extreme exercise]]: Posts on viral illness, athlete's heart, and camp risk.
 - [[src-gw-lmm-race-pace-posts-2026|Gordo writing: LMM race pace posts (Nov 30 and Dec 7, 2026)]]: Feel the Byrn serialization of LMM Ch8 Race Pace And Training Zones and Ch9 What Is Marathon Race Pace? (both full text).
+- [[src-gw-lmm-manipulating-mileage-2026|Gordo writing: Manipulating Mileage (Feel the Byrn, Dec 28, 2026)]]: LMM serialization post, a case study of a 14-day block on dropping run mileage without reducing total training volume (full text, free post; serializes LMM Ch12).
 - [[src-gw-nutrition-and-weight|Gordo writing: nutrition, sports nutrition, and weight]]: Posts on fueling, energy availability, and weight.
 - [[src-gw-lmm-unforced-errors-2026|Gordo writing: Reducing Unforced Errors (Feel the Byrn, Dec 14, 2026)]]: LMM serialization post on the most common training mistakes: zone creep, dropping easy training, supplemental work done hard, depletion training, and chronic soreness (full text, free post).
 - [[src-gw-strength|Gordo writing: strength series (2023)]]: His 2023 strength series with John Hellemans; two posts read.
@@ -186,6 +187,7 @@ Free reference on endurance training and physiology by Gordo Byrn, with sources 
 - [[src-gw-off-season-summary|The off-season: what Gordo's writing says (long-form summary)]]: Bot team long-form summary of the off-season in Gordo's own published writing (posts, books), with two independent reviews, Physiology notes, and house style; v2.7, Dec 2026.
 - [[src-gw-training-camps-summary|Training camps in Gordo's writing (long-form summary)]]: Bot team long-form summary of training camps in Gordo's published writing: purpose, volume, the mix of sports, length, intensity, recovery, Epic Camp, risks, fueling, and season placement; v1.5, Dec 2026.
 - [[src-evidence-rule|Why We Changed the Evidence Rule (bot team one-pager, Physiology-reviewed)]]: The one-pager that sets out our evidence rule (built by Gordo with the bot team, 2026-12-14; updated 2026-12-15): study-size floors by outcome type, the confidence interval test, labels for observational studies and pools, and the reasons.
+- [[src-first-70-3-college-guide|Your First 70.3: a guide for the beginner, college-aged triathlete (bot team, Dec 25, 2026)]]: Bot team guide for a beginner racing a first 70.3: Green, Tempo, and Red zones; a repeatable weekly schedule; long runs; race day; and fueling.
 - [[src-zone-seminar-bek|Zone seminar with Bek Olimjon (Nov 15, 2026) and the Substack post]]: Gordo's seminar on training zones; summarized in his Nov 18, 2026 post 'Everything About Training Zones'.
 
 ## Bot Skills & Tools

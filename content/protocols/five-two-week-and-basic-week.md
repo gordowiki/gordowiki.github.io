@@ -3,7 +3,7 @@ title: "The 5:2 week and the basic week"
 description: "Five loading days and two off days; flat repeating week; the Forever Week test."
 tags:
   - protocol
-updated: 2026-12-14
+updated: 2026-12-28
 ---
 - **5:2 (Gordo, 2022):** five loading days, two days chilling; compress a modest week into five; 20 hours of training in five days as an example; the radical part is recovery, about 60 hours off ([[src-rich-roll-713]]).
 - **Modern basic week (Gordo, 2026):** every week has an endurance focus; duration, not intensity, flexes on the Flex Day; doubles throughout; easy means active; more easy days than you think ([[book-physics-of-performance]], Ch2). A novice version: something every day (mostly easy), a single peppy day, strength twice a week, quickness once a week.
@@ -30,3 +30,6 @@ Related: [[block-periodization]], [[norwegian-method]], [[recovery-and-rejuvenat
 
 ## Fallback when sore (2026-12-14)
 - If you do not feel great for the first Tempo Day of the week, drop the X-Day and shift to a Basic Week limited to one or two Tempo Days ([[src-gw-lmm-unforced-errors-2026]], 2026-12-14).
+
+## First 70.3 guide (bot team, 2026-12-25; agent report)
+- The bot team's "Your First 70.3" guide ([[src-first-70-3-college-guide]]) says to build a repeatable basic week before adding Long Days: for triathlon, the 3-3-3 week (three swims, three bikes, three runs). During exams, keep frequency and shorten sessions; "A shorter week you complete beats a big week you abandon."

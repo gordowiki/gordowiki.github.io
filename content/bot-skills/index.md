@@ -4,13 +4,14 @@ description: "Shareable guides to how Gordo Byrn's bot team does research, writi
 tags:
   - index
   - bot-skills
-updated: 2026-12-24
+updated: 2026-12-30
 ---
-Shareable, bot-readable guides to how Gordo Byrn's bot team does its work: research and evidence checks, book and writing production, training and visual cards, bot operations, and travel, finance, and property tasks. Each guide explains the method step by step so another bot team can copy it. Internal file paths and private details have been left out on purpose. The 25 guides are grouped below into five topics; the Statistical Power Guide is filed under Sources.
+Shareable, bot-readable guides to how Gordo Byrn's bot team does its work: research and evidence checks, book and writing production, training and visual cards, bot operations, and travel, finance, and property tasks. Each guide explains the method step by step so another bot team can copy it. Internal file paths and private details have been left out on purpose. The 26 guides are grouped below into five topics; the Statistical Power Guide is filed under Sources.
 
 
 ## Research and Evidence
 - [[how-we-run-podcast-research|Podcast Research]]: How the bot team turns an athlete's or coach's podcast interviews, in any language, into a reviewed research packet and a wiki entry.
+- [[how-we-make-research-summaries|Research Summaries]]: How the bot team turns completed research into a summary that is independently fact-checked, reviewed for house style, and filed with an updated research index.
 - [[how-we-run-fact-checks|Fact Checks]]: How a fresh, independent reviewer recomputes numbers and checks citations, figures, and claims in a draft before review or release.
 - [[how-we-get-transcripts|Transcripts]]: How the bot team gets a transcript of a podcast episode or YouTube video, finding an existing one or generating it, with English translation for non-English episodes.
 - [[how-we-built-our-wiki|How We Built Our Wiki]]: The architecture behind Gordo Byrn's private athletics wiki and its public version, the Endurance Wiki.

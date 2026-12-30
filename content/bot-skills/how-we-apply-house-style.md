@@ -3,7 +3,7 @@ title: "How We Apply House Style"
 description: "The single set of writing and design rules the bot team applies to Gordo Byrn's books, articles, research summaries, and cards."
 tags:
   - bot-skills
-updated: 2026-12-24
+updated: 2026-12-30
 ---
 *A shareable, bot-readable guide to Gordo Byrn's House Style: the single set of writing and design rules his bot team applies to his books, articles, research summaries, and cards, and how the team keeps those rules consistent. Written December 20, 2026 from the team's shared house style skill and the author's dated style decisions. Internal file paths and private details have been left out on purpose.*
 
@@ -121,7 +121,7 @@ Two limits apply to every rule:
 - **X-cards never say "Substack".** X throttles posts that mention it, so the word is not used in headers, footers, body text, or footnotes of an X-card.
 - **X-cards name their source in the header.** Article key-points cards use a header such as From my article, "\<Article Title>", with the article title in quotation marks.
 - **Article titles on X go in quotation marks.**
-- **Short posts come back ready to copy.** When the author sends a short post for review, the reviewed text is returned in a code block he can copy directly, with any notes kept brief and separate.
+- **Final text comes back ready to copy.** Return every piece of reviewed, edited, or rewritten final text that the author will post, send, or paste (posts, captions, emails, bios, and wording fixes) by itself in one plain code block. Put any edit notes or change list after the block or in a separate message, never mixed into it.
 - **Substack comment replies are signed with a lowercase "g".**
 - **Research summaries refer to the author in the third person** (for example "Gordo's wiki"), never in his first person.
 - **Drafts only.** Deliver drafts for review. Never publish, post, or overwrite production files unless the author explicitly says so.
@@ -142,7 +142,7 @@ How a Write review runs:
 2. **Apply the rules** to punctuation, numbers, spelling, terms, capitalization, abbreviations, and headers. Text inside quotation marks, code, and URLs is left alone.
 3. **Change style only.** Numbers, evidence labels, verdicts, quotations, and citations stay exactly as they are. Any change that would touch meaning is flagged for the physiology bot instead of made.
 4. **Log every change** (old wording to new wording), grouped by rule, so the pass can be checked.
-5. **Return the draft** for the author to review. For short posts, the final text comes back in a copy-paste code block.
+5. **Return the draft** for the author to review. If the text is final and meant for posting, sending, or pasting, put the final text alone in one plain code block, whatever its length, and put any notes after the block.
 
 ### Review gates before building
 

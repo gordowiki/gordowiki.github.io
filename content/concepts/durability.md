@@ -3,7 +3,7 @@ title: "Durability"
 description: "The ability to hold performance parameters over prolonged exercise; Gordo's depth idea and run-durability methods."
 tags:
   - concept
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 ## Definition used in the wiki
 "The time of onset and magnitude of deterioration of physiological performance parameters over time during prolonged exercise" (Maunder and Seiler wording, quoted by Gordo in [[src-gw-durability-and-running]], 2022-12-05 and 2023-11-16).
@@ -12,7 +12,7 @@ updated: 2026-12-21
 - He prefers "depth": fitness that cannot be disturbed by shocks in pace, heat, altitude, or time ([[src-gw-durability-and-running]], 2022-12-05).
 - Durability "links most closely to how much energy has gone through those cells, which is to say volume"; high-torque work and eccentric loading help but are secondary ([[src-zone-seminar-bek]]).
 - A lack of durability is "best addressed by additional easy volume. Challenge yourself via duration and frequency" ([[book-physics-of-performance]], Notes).
-- Frequency runs build run durability and clear niggles ([[frequency-runs]]). Long runs add stimulus through duration, not pace ([[book-low-mileage-marathoner]], Ch11).
+- Frequency runs build run durability and clear niggles ([[frequency-runs]]). Long runs add stimulus through duration, not pace ([[book-low-mileage-marathoner]], App. A).
 - Race pace falls in the Green Zone for most amateurs, so Green Zone durability is the marathon limiter ([[book-physics-of-performance]], Ch2).
 - The 2025 season review planned long runs from August to boost durability ([[src-gw-durability-and-running]]).
 
@@ -37,3 +37,7 @@ Gordo (volume and Green Zone depth) and Almgren (long hard runs, added in 2026) 
   - Defined as how well physiology holds up during prolonged exercise (Maunder, Seiler, and Mildenhall 2021) and added to the classic endurance performance model by Jones and Kirby (2025).
   - Build timescale: about 8 to 10 weeks in small trials (Matomäki 2023, n = 35 sedentary/recreational cyclists; Zanini 2025, n = 28 well-trained male runners adding twice-weekly strength and plyometrics improved 90-minute running economy by 2.1% and fatigued time to exhaustion by 35%). Regular long runs were associated with smaller 90-minute oxygen-cost drift (3.1% vs 6.0%, Zanini 2026, two groups of 13).
   - Detraining data for durability are thin; read timeframes as directional ranges ([[contradictions-and-gaps]], item 92).
+
+## Fitness and durability in the LMM Ch12 post (2026-12-28)
+- Marathon-specific adaptation has two main components, fitness and durability: fitness shows as reduced heart rate and reduced lactate at marathon pace; durability is felt as less post-workout soreness and the ability to return to normal training more rapidly ([[book-low-mileage-marathoner]], Ch12; [[src-gw-lmm-manipulating-mileage-2026]], 2026-12-28).
+- When pushing durability with a Run-Focus Week, be extremely careful with sustained intensity; "Never push volume and intensity at the same time." Lower heart rates do not remove the muscular cost of marathon-pace running (same post).

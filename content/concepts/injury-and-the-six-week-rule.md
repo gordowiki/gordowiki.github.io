@@ -3,12 +3,12 @@ title: "Injury, the six-week ceiling, and unforced errors"
 description: "Gordo's six-week mileage rule and his 2025 injury; how Almgren handles injury risk."
 tags:
   - concept
-updated: 2026-12-14
+updated: 2026-12-30
 ---
 ## Gordo (gordo-writing)
 - **Hubris:** a six-week block averaged about 61 km per week (61.9, 66.7, 70.8, 52.4, 52.7, 58.4 km), then injury; a femoral shaft bone stress injury was suspected, an MRI ruled it out, and a likely chronic inflammation, bursitis, or tendonitis remained ([[book-how-to-train]], Ch16).
 - **Six-week mileage ceiling** of about 50 km per week, counted back from the first sign; [[kat-matthews]] ran 8:10:34 with a 50 km per week cap ([[book-how-to-train]], Ch16).
-- In the LMM the rule is expressed as six-week cycles when adding 15 minutes to a weekly run and judging total load over six-week windows ([[book-low-mileage-marathoner]], Ch11, Ch3). Chapter 7 is about reducing unforced errors ([[book-low-mileage-marathoner]]).
+- In the LMM the rule is expressed as six-week cycles when adding 15 minutes to a weekly run and judging total load over six-week windows ([[book-low-mileage-marathoner]], App. A, Ch3). Chapter 7 is about reducing unforced errors ([[book-low-mileage-marathoner]]).
 - PT work: [[fab-five-and-pt-feet]]; gait assessment at Texas Children's Hospital on Day 1,045 ([[book-how-to-train]], Ch18).
 - Non-injury rule: do not push load in an energy deficit ([[src-gw-nutrition-and-weight]], 2026-01-18).
 
@@ -33,3 +33,7 @@ Related: [[low-mileage-running]], [[recovery-and-rejuvenation]].
 
 ## Chronic soreness (LMM post, 2026-12-14)
 - "Chronic Soreness: is not part of my training system." Constant soreness means the loading system is off; "Injuries start as soreness that doesn't clear." Cross-training and the back-to-back weekly Easy Days are there to reduce soreness. You should feel great for the first Tempo Day each week; if not, drop the X-Day and shift to a Basic Week with one or two Tempo Days ([[src-gw-lmm-unforced-errors-2026]], 2026-12-14). See [[five-two-week-and-basic-week]], [[x-day-and-run-focus-week]].
+
+## Backing off run mileage without losing volume (LMM Ch12 post, 2026-12-28)
+- "Manipulating Mileage" (Feel the Byrn, 2026-12-28; serializes LMM Ch12; [[src-gw-lmm-manipulating-mileage-2026]]): whenever injury risk feels high, space out run workouts, seek massage, physical therapy (PT), or both to reduce muscular tension, and maintain volume with cycling-led cross training. In the Week 2 example, the first Tempo Day and the X-Day were skipped because muscular tension remained high.
+- Watch subjective markers (mood, soreness, appetite, sleep quality), especially changes in post-workout soreness, both unexpected increases and decreases. After muscular tension returns to normal, ask whether the Run-Focus Week was too aggressive (same post). Consistent with the chronic soreness guidance from the December 14 post above.

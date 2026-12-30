@@ -3,7 +3,7 @@ title: "Energy turnover"
 description: "Gordo's central claim: total energy passing through the cells dominates protocol choice; plus the DLW and MET-hour checks."
 tags:
   - concept
-updated: 2026-12-14
+updated: 2026-12-28
 ---
 > [!note] Contains bot estimates
 > Some figures on this page come from AI-agent analysis and are labeled as estimates. They have not been independently verified.
@@ -30,3 +30,6 @@ Related: [[nutrition-and-fueling]], [[low-mileage-running]], [[performance-pyram
 
 ## 2026-12-14 restatement
 - "Easy training is the foundation because energy turnover is the primary driver of endurance adaptations" ([[src-gw-lmm-unforced-errors-2026]], 2026-12-14), in the context of not dropping easy sessions when busy or tired.
+
+## "Vigorous" in cohort studies (Gordo, 2026-12-26)
+- Gordo: vigorous in these studies is not hard intervals. It starts at 6 metabolic equivalents of task (METs), and the classifier does not separate anything above 6 METs, so such posts are easy to misread as a case for hard intervals. See [[met-hours-and-energy-expenditure]].

@@ -3,7 +3,7 @@ title: "Gordo's testing data (as documented)"
 description: "HRmax, lactate, VO2max, FTP, and run paces with dates and sources."
 tags:
   - training
-updated: 2026-12-07
+updated: 2026-12-30
 ---
 > [!note] Contains bot estimates
 > Some figures on this page come from AI-agent analysis and are labeled as estimates. They have not been independently verified.
@@ -20,7 +20,7 @@ updated: 2026-12-07
 | 240 W burn | about 1,000 kcal per hour at HR low 130s | Mar 2026 | [[src-gw-nutrition-and-weight]] |
 | Bike HRmax | around 166 | Nov 2026 | [[src-zone-seminar-bek]] |
 | Run HRmax | 174 bpm | Sept 15, 2026 | [[book-low-mileage-marathoner]] |
-| Marathon pace | 14.1 kph (8.8 mph), which the LMM calls "2:58 marathon pace" (a 2:58 finish; about 4:15 per km) | Sept 2026 | [[book-low-mileage-marathoner]] |
+| Marathon pace | 14.1 kph (8.8 mph), which the LMM calls "2:59:33 marathon pace" (about 4:15 per km) | Sept 2026 | [[book-low-mileage-marathoner]] |
 | Core Pace (older) | 4:08 per km | July 2025 | [[src-gw-epic-camps-and-seasons]] |
 | Bike FTP (Edge profile) | 282 W; body weight on profile 76.7 kg (KOM Bot also cites 77.3 kg) | Oct 2026 | [[src-kom-bot-independence-pass]] (agent report) |
 | System weight | 87.4 kg | Oct 3, 2026 | [[src-kom-bot-independence-pass]] (agent report) |
