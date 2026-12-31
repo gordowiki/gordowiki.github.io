@@ -17,6 +17,7 @@ updated: 2026-12-30
 - Easy means active. If you need an off day rather than an easy day, you overdid it ([[book-physics-of-performance]], Ch2).
 - In well-trained athletes, low-intensity training can have a negative cost, because the athlete can recover while training ([[book-physics-of-performance]], Ch2).
 - **Off-season easy days (gordo-ruling, 2026-12-30).** Easy days mean low-stress days, not necessarily only Zone 1 training. Particularly long Zone 1 days, or long days back to back, may not be easy days. See [[recovery-and-rejuvenation]] and [[contradictions-and-gaps]] item 73.
+- **Off-season quickness (gordo-ruling, 2026-12-30).** Quickness can start right away in the off-season, as long as it stays low stress (short efforts, long recovery). Remove main sets for the first 14 days, as he said on December 15, 2026; quickness is not a main set ([[contradictions-and-gaps]], item 74).
 
 ## Other sources
 - [[stephen-seiler]]: Gordo has noted an open debate and pointed to Seiler's video; the wiki holds no Seiler primary source ([[src-gw-zones-and-lactate]], 2025-01-27). Do not attribute a position to Seiler from this page. The wiki's stance remains Gordo's: it is not possible to go too easy.
