@@ -4,8 +4,10 @@ description: "Feel the Byrn serialization of LMM Ch8 Race Pace And Training Zone
 tags:
   - source
   - gordo-writing
-updated: 2026-12-14
+updated: 2026-12-31
 ---
+- **Current guidance, gordo-ruling, 2026-12-31:** Marathon-pace workouts are run by pace, not to a heart rate target. Marathon pace is derived from half-marathon and key workout performance. Heart rate may sit at the bottom of Zone 3 at times; this is an observation, not a target. Heart rate and feel are used to check the workout against the cushion ([[contradictions-and-gaps]], item 95). The posts below record what was published on their dates; zone readings describe the observed cushion.
+
 **Source type:** `gordo-writing`. Two Feel the Byrn posts serializing [[book-low-mileage-marathoner]] Ch8 and Ch9.
 
 | Date | Slug | Depth read | Key points |

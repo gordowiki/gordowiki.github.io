@@ -3,7 +3,7 @@ title: "Training zones"
 description: "Green, Tempo, and Red zones and the five-zone scale; how Gordo's zone grouping changed between 2023 and 2026."
 tags:
   - concept
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 > [!info] Simple HRmax caps (book numbers)
 > Without lactate testing: Green up to about 75% of HRmax and Tempo up to about 85% of HRmax. Beginners are safer starting lower: under about 70% of HRmax for Green and under about 80% for Tempo. When unsure, skew errors left (make mistakes on the easy side). These are caps, not targets, and heart rate at a given effort changes from day to day.
@@ -15,7 +15,7 @@ updated: 2026-12-28
 - Four domains: Moderate (Green), Heavy (Zone 3, 1 to 2 mmol above baseline), Severe (Zones 4 and 5), Extreme (Zones 6 and 7) ([[src-gw-zones-and-lactate]], 2026-03-30).
 - Most athletes set zones too high; beginners often cannot feel Zone 1 or 2 because they mistake the first lactate rise for the second threshold ([[src-gw-zones-and-lactate]], 2026-11-18).
 - **Simple HRmax caps without lactate testing (gordo-ruling, 2026-12-12):** about 75% of HRmax for Green and about 85% for Tempo as the main guidance ([[book-low-mileage-marathoner]], Ch8 prints 86%); beginners start under 70% and under 80% ([[src-zone-seminar-bek]]); skew errors left. Heat, hydration, and feeding move heart rate, so treat these as rough caps ([[heart-rate-and-hrmax]]; [[contradictions-and-gaps]] item 65).
-- Race pace is lower in the zones than athletes think. [[book-physics-of-performance]], Ch2, says marathon pace is a **Green Zone pace** for nearly everyone, "not Zone 3." **gordo-ruling, 2026-12-05:** the LMM Reality Check cushion should keep marathon pace towards the bottom of Zone 3. Flag the Physics "not Zone 3" line for revision. See [[reality-check-workout]].
+- Race pace is lower in the zones than athletes think. [[book-physics-of-performance]], Ch2, says marathon pace is a **Green Zone pace** for nearly everyone, "not Zone 3." **History, gordo-ruling, 2026-12-05 (superseded 2026-12-31):** the LMM Reality Check cushion should keep marathon pace towards the bottom of Zone 3; the Physics "not Zone 3" line was then flagged for revision. See the current marathon-pace guidance below and [[reality-check-workout]].
 
 ## Other sources
 - [[john-hellemans]]'s subjective perception chart (breathing, ease of movement, overall feeling) is the base of the five-zone scale ([[book-from-lemon-to-legend]]).
@@ -25,7 +25,8 @@ updated: 2026-12-28
 
 ## Agreements and disagreements
 - **Gordo versus himself (evolution).** In Oct 2023 [`zone-basics`](https://feelthebyrn.substack.com/p/zone-basics) the Tempo target was **Zones 3 and 4** and the Red target Zone 5 ([[src-gw-zones-and-lactate]]); in the 2025 Lemon and 2026 LMM it is Tempo = Zone 3 and Red = Zones 4 and 5. Treat the later books as current; see [[contradictions-and-gaps]].
-- **Marathon pace (gordo-ruling, 2026-12-05):** the LMM Reality Check cushion should keep us towards the bottom of Zone 3. The Nov 2026 seminar still stands as a reminder that one session can read as Zone 2, Zone 3, or Tempo depending on whether you use feel, lactate, heart rate, or velocity, and that the label can "not matter" in that narrower sense ([[src-zone-seminar-bek]]).
+- **Marathon pace:** **Current guidance, gordo-ruling, 2026-12-31:** Marathon-pace workouts are run by pace, not to a heart rate target. Marathon pace is derived from half-marathon and key workout performance. Heart rate may sit at the bottom of Zone 3 at times; this is an observation, not a target. Heart rate and feel are used to check the workout against the cushion ([[contradictions-and-gaps]], item 95).
+- **History, marathon pace (gordo-ruling, 2026-12-05; superseded 2026-12-31):** the LMM Reality Check cushion should keep us towards the bottom of Zone 3. The Nov 2026 seminar still stands as a reminder that one session can read as Zone 2, Zone 3, or Tempo depending on whether you use feel, lactate, heart rate, or velocity, and that the label can "not matter" in that narrower sense ([[src-zone-seminar-bek]]).
 - **Gordo versus Almgren.** Gordo: "never use nominal lactate values" ([[book-from-lemon-to-legend]], 2023-11-13 post) and yet caps Tempo at 3 mmol or 85% HRmax following Bakken ([[norwegian-method]]). Almgren uses absolute 2 and 3 mmol targets and lowered them in the marathon block ([[src-almgren-summary]]). See [[lactate-testing]].
 
 Related: [[easy-training-and-zone-1]], [[threshold]], [[lactate-testing]], [[heart-rate-and-hrmax]], [[polarized-vs-pyramidal]].

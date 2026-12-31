@@ -3,8 +3,11 @@ title: "Core Pace"
 description: "Gordo's term for the validated race pace used in specific work; must be re-established every year."
 tags:
   - concept
-updated: 2026-12-07
+updated: 2026-12-31
 ---
+## Setting marathon pace (current guidance, 2026-12-31)
+- **Current guidance, gordo-ruling, 2026-12-31:** Marathon-pace workouts are run by pace, not to a heart rate target. Marathon pace is derived from half-marathon and key workout performance. Heart rate may sit at the bottom of Zone 3 at times; this is an observation, not a target. Heart rate and feel are used to check the workout against the cushion ([[contradictions-and-gaps]], item 95). Earlier dated descriptions below, including July 2025 Core Pace values, describe individual cases.
+
 - In the LMM, Core Pace is the pace used for specific segments (for example each third of the [[reality-check-workout]]) and is validated by finishing the session under a heart rate cushion; if the heart rate hits the cap, Core Pace was set too fast ([[book-low-mileage-marathoner]], Ch5, Ch9).
 - July 2025 value: 4:08 per km, described as 70.3 pace at altitude and Zone 2 pace at sea level; "these pace targets will need to be re-established every year" ([[src-gw-epic-camps-and-seasons]], 2025-07-24).
 - Sept 2026 marathon pace he refers to: 14.1 kph (8.8 mph) ([[book-low-mileage-marathoner]]).

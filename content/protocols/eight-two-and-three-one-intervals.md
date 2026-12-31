@@ -3,9 +3,9 @@ title: "8/2, 3/1, and 45/15 sessions"
 description: "Long, short, and speed interval formats in the LMM and the Nov 2026 priming sessions."
 tags:
   - protocol
-updated: 2026-12-30
+updated: 2026-12-31
 ---
-- **8/2 (morning, long):** 8 minutes at Tempo/marathon pace with 2 minutes easy; a standard 7 x 8/2 workout with a 10-minute warm-up lasts 80 minutes ([[book-low-mileage-marathoner]]).
+- **8/2 (morning, long):** 8 minutes at marathon pace with 2 minutes easy; a standard 7 x 8/2 workout with a 10-minute warm-up lasts 80 minutes ([[book-low-mileage-marathoner]]). Earlier wiki wording, before 2026-12-31, called this "Tempo/marathon pace." **Current guidance, gordo-ruling, 2026-12-31:** Marathon-pace workouts are run by pace, not to a heart rate target. Marathon pace is derived from half-marathon and key workout performance. Heart rate may sit at the bottom of Zone 3 at times; this is an observation, not a target. Heart rate and feel are used to check the workout against the cushion ([[contradictions-and-gaps]], item 95).
 - **3/1 (short intervals):** 3 minutes Tempo, 1 minute recovery; "less stressful than the 8/2 pattern".
 - **45/15 (speed):** 45 seconds at 5K pace with 15 seconds off.
 - Example priming and evening pairs (Oct 27 and 29, 2026): 5 x 8 minutes at 8.8 mph with 2 minutes rest in the morning, then 3-minute reps and 5K-pace 45-second reps in the evening ([[src-zone-seminar-bek]]). Rule: the afternoon session should look and feel better than the morning.

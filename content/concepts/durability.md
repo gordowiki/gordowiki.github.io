@@ -3,7 +3,7 @@ title: "Durability"
 description: "The ability to hold performance parameters over prolonged exercise; Gordo's depth idea and run-durability methods."
 tags:
   - concept
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 ## Definition used in the wiki
 "The time of onset and magnitude of deterioration of physiological performance parameters over time during prolonged exercise" (Maunder and Seiler wording, quoted by Gordo in [[src-gw-durability-and-running]], 2022-12-05 and 2023-11-16).
@@ -13,7 +13,7 @@ updated: 2026-12-30
 - Durability "links most closely to how much energy has gone through those cells, which is to say volume"; high-torque work and eccentric loading help but are secondary ([[src-zone-seminar-bek]]).
 - A lack of durability is "best addressed by additional easy volume. Challenge yourself via duration and frequency" ([[book-physics-of-performance]], Notes).
 - Frequency runs build run durability and clear niggles ([[frequency-runs]]). Long runs add stimulus through duration, not pace ([[book-low-mileage-marathoner]], App. A).
-- Race pace falls in the Green Zone for most amateurs, so Green Zone durability is the marathon limiter ([[book-physics-of-performance]], Ch2).
+- **Earlier view, recorded history:** Race pace falls in the Green Zone for most amateurs, so Green Zone durability is the marathon limiter ([[book-physics-of-performance]], Ch2). **Current guidance, gordo-ruling, 2026-12-31:** Marathon-pace workouts are run by pace, not to a heart rate target. Marathon pace is derived from half-marathon and key workout performance. Heart rate may sit at the bottom of Zone 3 at times; this is an observation, not a target. Heart rate and feel are used to check the workout against the cushion ([[contradictions-and-gaps]], item 95).
 - The 2025 season review planned long runs from August to boost durability ([[src-gw-durability-and-running]]).
 - **gordo-ruling, 2026-12-30:** in marathon-specific preparation, the Marathon Simulator takes the place of the longer continuous runs described on December 5, 2026; see [[long-runs]] and [[contradictions-and-gaps]] items 6 and 14 ([[book-low-mileage-marathoner]], Chapter 13).
 
