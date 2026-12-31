@@ -3,13 +3,15 @@ title: "Training weight and body composition"
 description: "Strongest training weight, race weight, and his stated weights; and the KOM Bot system weight note."
 tags:
   - concept
-updated: 2026-12-05
+updated: 2026-12-30
 ---
 ## Gordo's position (gordo-writing)
 - Aim for **strongest training weight**: a weight where sleep comes easily, minor cuts heal quickly, and recovery is rapid; its seven to ten day average should be stable across weeks ([[book-from-lemon-to-legend]], Ch1 and Ch3). A Ch3 section, Getting To Race Weight, explains how athletes at the sharp end can cycle body weight across a season.
 - His weights: lightest 73 kg; race 74 to 75; strongest training 77 to 78; fastest recovery 80; BMI 22.0 to 24.2; "never lose the last kilo" ([[book-how-to-train]], Ch4). A 2025 underweight mistake lasted about five days around Roth.
 - **Current usual range (gordo-ruling, 2026-12-05):** he moves between 75 and 77 kg; the widest range over the last four years is 74 to 80 kg. The March 2026 figure of about 78 kg (172 lb) ([[src-gw-nutrition-and-weight]]) sits in the four-year range. After the 2025 season he chose to gain weight and focus on anabolism: "It is a mistake to push load in an energy deficit" ([[src-gw-nutrition-and-weight]], 2026-01-18).
 - Anabolic (build, in surplus) versus race-specific (small deficit) phases ([[src-gw-nutrition-and-weight]], 2025-06-16 and 2025-06-27).
+
+- **Off-season and seasonal weight (gordo-ruling, 2026-12-30).** Off-season and seasonal weight gain is natural, and a little weight gain is expected. For athletes in northern climates with a long, dark winter, trying to stay particularly lean across the winter is unnatural and likely unhealthy. Endurance athletes often use the lightest weight they reached in summer as their reference point. That is often a depleted weight, so they judge weight gain against it rather than against their normal, natural training weight ([[contradictions-and-gaps]], item 78).
 
 ## Data hygiene
 - The 87.4 kg in the KOM Bot record is **system weight** (rider plus bike and kit, with about 11.3 kg of bike and kit by KOM Bot's arithmetic), not body weight ([[src-kom-bot-independence-pass]]). Physiology uses a fixed 75 kg for 2026 modeling ([[src-met-hours-nov-2026]]). The three numbers answer different questions; see [[contradictions-and-gaps]].

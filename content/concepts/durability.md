@@ -15,6 +15,7 @@ updated: 2026-12-30
 - Frequency runs build run durability and clear niggles ([[frequency-runs]]). Long runs add stimulus through duration, not pace ([[book-low-mileage-marathoner]], App. A).
 - Race pace falls in the Green Zone for most amateurs, so Green Zone durability is the marathon limiter ([[book-physics-of-performance]], Ch2).
 - The 2025 season review planned long runs from August to boost durability ([[src-gw-durability-and-running]]).
+- **gordo-ruling, 2026-12-30:** in marathon-specific preparation, the Marathon Simulator takes the place of the longer continuous runs described on December 5, 2026; see [[long-runs]] and [[contradictions-and-gaps]] items 6 and 14 ([[book-low-mileage-marathoner]], Chapter 13).
 
 ## Other sources
 - [[andreas-almgren]]: his marathon bottleneck is durability, running fast after about 1 h 30 to 1 h 50 min; he added hard long runs and slower easy pace in 2026 ([[src-almgren-summary]], CC243, ML248, RE4).

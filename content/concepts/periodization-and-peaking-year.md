@@ -3,7 +3,7 @@ title: "Season design and the one-peak year"
 description: "How many peaks per year, how long to focus, and recovery after an A race."
 tags:
   - concept
-updated: 2026-12-16
+updated: 2026-12-30
 ---
 ## Gordo (gordo-writing)
 - **One peak per year**, long anabolic blocks, bottom-up fitness ([[src-gw-blocks-and-periodization]], 2025-09-01).
@@ -22,3 +22,9 @@ Related: [[block-periodization]], [[recovery-and-rejuvenation]].
 
 ## Dan Lorang (podcast research, approved 2026-12-16)
 - [[dan-lorang]]: no master plan; a repeating cycle of technique, then speed or VO2max, then strength and strength endurance, then "economization" (race-specific work 8 to 12 weeks before the main race), two or three times a season with shorter phases after the first race (TTS175 25:56 to 39:26) [E]. Load rises in a set order: volume, then intensity, then frequency (R24 S3); 2:1 or 3:1 load cycles for some athletes (TTS175 40:52). No large-cohort evidence for the phase order, phase lengths, or load cycles ([[src-lorang-summary]], section 7).
+
+## Current guidance (gordo-ruling, 2026-12-30)
+- **Off-season timing (gordo-ruling, 2026-12-30).** Take the off-season immediately after each year's A event. After a breakthrough season or a performance that takes the athlete to a completely new level, take recovery seriously, and the higher the level achieved, the more seriously. Beginners and developing athletes do not need to back off as much. Near the limits of human performance, recovery after the season and after a breakthrough needs to be taken very seriously. This means staying active while lowering stress so that the body's recovery and hormonal systems can fully recover, not sitting on the couch ([[contradictions-and-gaps]], item 77).
+- **Off-season length (gordo-ruling, 2026-12-30).** Fourteen days is the minimum off-season for any athlete. For most people, the standard is closer to 28 days: a very quick, large drop in training for the first 14 days, followed by at least two more weeks of very low stress. Easy days mean low-stress days, not necessarily only Zone 1 training; particularly long or back-to-back Zone 1 days may not count as easy days. A six-month off-season or recovery period after a race usually implies that something went wrong: the athlete chose an A race far beyond their general capacity, or made errors in specific preparation. The two most common errors are getting way too light and giving themselves way too much stress. Together, these can tip an athlete into non-functional overreaching and, for a few, overtraining syndrome, which can cost years of training ([[contradictions-and-gaps]], item 73).
+- **Heavy lifting (gordo-ruling, 2026-12-30).** Returning to heavy lifting takes a preparation period. Heavy lifting normally fits best in the second half of winter. For a Northern Hemisphere athlete, that is typically January into the first half of February, about six weeks when outdoor training conditions are at their worst. Put the training stress in the gym during that period, leaving enough time afterward to add sport-specific strength work ([[contradictions-and-gaps]], item 76).
+- **Pacing (gordo-ruling, 2026-12-30).** Be strong at the end of all things: races, training blocks, seasons, and years. Gordo does not like telling athletes to "go big early" ([[contradictions-and-gaps]], item 84).

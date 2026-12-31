@@ -3,7 +3,7 @@ title: "Overtraining syndrome and burnout"
 description: "Gordo's and Hellemans's account of how athletes make themselves ill, and the warning signs."
 tags:
   - concept
-updated: 2026-12-24
+updated: 2026-12-30
 ---
 - **Series (Feb 2023, [[src-gw-posts-04]]):** "You are extremely unlikely to get sick from exercise." Illness needs the load plus an impaired capacity to recover (chronic energy deficit, constant time-zone changes, poor sleep). Healthy loading shows stable mood, sleep, and nutrition; stay at your strongest training weight. Warning signs include ravenous hunger for sugar and starch and erratic sleep ("back off once sleep is erratic").
 - **Hellemans heuristic:** "One failed workout a week is not an issue. Two is the beginning of a pattern."
@@ -18,3 +18,6 @@ Related: [[recovery-and-rejuvenation]], [[sleep-and-stress]], [[hrv-and-readines
 - His own 2026 error: sick after excessive load at Epic Camp Italy ([[nationals-2026]]).
 
 See also: [[src-autonomic-balance-2026]] (bot team, Dec 24, 2026): in small studies, heavy training, overreaching, and severe sleep or energy shortage lowered beta-receptor sensitivity to adrenaline, which recovered after rest (added 2026-12-24).
+
+## Current guidance (gordo-ruling, 2026-12-30)
+- **Errors in specific preparation (gordo-ruling, 2026-12-30).** The two most common errors are getting way too light and giving themselves way too much stress. Together, these can tip an athlete into non-functional overreaching and, for a few, overtraining syndrome, which can cost years of training. A six-month off-season or recovery period after a race usually implies that something went wrong ([[contradictions-and-gaps]], item 73).

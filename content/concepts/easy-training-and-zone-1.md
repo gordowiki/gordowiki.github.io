@@ -3,7 +3,7 @@ title: "Easy training and Zone 1"
 description: "Why Gordo trains mostly in Zone 1, how he finds it, and how it compares with Seiler's and the Norwegian views."
 tags:
   - concept
-updated: 2026-12-14
+updated: 2026-12-30
 ---
 > [!info] Simple HRmax caps (book numbers)
 > Without lactate testing: Green up to about 75% of HRmax and Tempo up to about 85% of HRmax. Beginners are safer starting lower: under about 70% of HRmax for Green and under about 80% for Tempo. When unsure, skew errors left (make mistakes on the easy side). These are caps, not targets, and heart rate at a given effort changes from day to day.
@@ -16,6 +16,7 @@ updated: 2026-12-14
 - "Zone 1 creates the general capacity for Zone 3" and popular advice of Zone 2 plus Zone 5 is "completely wrong" in his view; in a 14-day window he reports 92% of heart-rate-zone time in Zone 1 ([[src-zone-seminar-bek]]).
 - Easy means active. If you need an off day rather than an easy day, you overdid it ([[book-physics-of-performance]], Ch2).
 - In well-trained athletes, low-intensity training can have a negative cost, because the athlete can recover while training ([[book-physics-of-performance]], Ch2).
+- **Off-season easy days (gordo-ruling, 2026-12-30).** Easy days mean low-stress days, not necessarily only Zone 1 training. Particularly long Zone 1 days, or long days back to back, may not be easy days. See [[recovery-and-rejuvenation]] and [[contradictions-and-gaps]] item 73.
 
 ## Other sources
 - [[stephen-seiler]]: Gordo has noted an open debate and pointed to Seiler's video; the wiki holds no Seiler primary source ([[src-gw-zones-and-lactate]], 2025-01-27). Do not attribute a position to Seiler from this page. The wiki's stance remains Gordo's: it is not possible to go too easy.

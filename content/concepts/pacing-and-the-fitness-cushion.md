@@ -9,6 +9,7 @@ updated: 2026-12-30
 - **Fitness cushion** ([[book-low-mileage-marathoner]], Ch9): the workout heart rate ceiling sits 10 bpm below the highest 60-minute average from a best-effort half marathon; with a half marathon HR of 161 the ceiling is 151 ([[reality-check-workout]]). "The game you want to play is running marathon pace with as low a heart rate as possible."
 - Roth 2025 pacing errors: started too fast; the marathon's first 10 km were at about 4:04 to 4:20 per km and the half splits were 1:29:59 and 1:43:39 ([[book-how-to-train]], Ch21).
 - Skew errors left (undershoot) and Always Finish Strong ([[book-from-lemon-to-legend]], Ch4). **gordo-ruling, 2026-12-05:** always tell readers that errors should be skewed left: go too easy, do a little less, and be careful with pace targets. The goal is consistency, not intensity; it is a lifelong game, and performance comes across years, not single workouts. **Also (same date):** the Reality Check cushion should keep marathon pace towards the bottom of Zone 3 ([[reality-check-workout]]).
+- **Finish strong (gordo-ruling, 2026-12-30).** Be strong at the end of all things: races, training blocks, seasons, and years. Gordo does not like telling athletes to "go big early" ([[contradictions-and-gaps]], item 84).
 - [[dirk-bockel]]: "The way you race, you should mimic in training" ([[src-msmrl-20]]).
 
 Related: [[tapering-and-peaking]], [[durability]].

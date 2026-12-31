@@ -26,7 +26,7 @@ updated: 2026-12-30
 | 10 | Getting Started *(coming)* |  | [[frequency-runs]] |
 | 11 | [General Preparation](https://feelthebyrn.substack.com/p/general-preparation-for-marathoners) |  | [[double-threshold]], [[eight-two-and-three-one-intervals]], [[x-day-and-run-focus-week]] |
 | 12 | [Manipulating Mileage](https://feelthebyrn.substack.com/p/manipulating-mileage) | Free sample | [[x-day-and-run-focus-week]], [[cross-training]], [[injury-and-the-six-week-rule]] |
-| 13 | Specific Preparation *(coming)* |  |  |
+| 13 | Specific Preparation *(coming)* |  | [[long-runs]], [[reality-check-workout]] |
 | 14 | Peaking And Race Week *(coming)* |  |  |
 
 ## Appendices
@@ -39,3 +39,5 @@ updated: 2026-12-30
 | E | [Doc Hellemans on HRmax Testing](https://feelthebyrn.substack.com/p/doc-hellemans-on-max-heart-rate-testing) | | |
 
 Chapter 13 (Specific Preparation) has been written in the December 26, 2026 draft but is not yet posted online. Chapter 14 (Peaking and Race Week) is still being written.
+
+**gordo-ruling, 2026-12-30:** In specific preparation, the Marathon Simulator does the job Gordo had in mind on December 5, 2026 for longer continuous runs. Chapter 13 places it on Saturday of Week Nine and Week Four before the marathon; see [[long-runs]] and [[contradictions-and-gaps]] items 6 and 14.

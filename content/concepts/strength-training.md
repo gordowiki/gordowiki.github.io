@@ -3,7 +3,7 @@ title: "Strength training"
 description: "Everyone does at least a little gym work weekly from mid-teens; just get it done; winter strength blocks go Green Zone only."
 tags:
   - concept
-updated: 2026-12-16
+updated: 2026-12-30
 ---
 ## Gordo's position (gordo-writing)
 - Sequence: **gym strong, then sport-specific strong, then fit**; leg press pyramid 10/8/6/5/5; [[julie-dibens]] on high torque ([[book-how-to-train]], Ch10).
@@ -46,3 +46,6 @@ Related: [[injury-and-the-six-week-rule]], [[cross-training]].
 ## Added 2026-12-16
 - Creatine adds a small strength and lean-mass gain only alongside resistance training ([[src-creatine-summary]]).
 - Off-season strength in Gordo's writing: [[src-gw-off-season-summary]].
+
+## Current guidance (gordo-ruling, 2026-12-30)
+- **Heavy lifting (gordo-ruling, 2026-12-30).** Returning to heavy lifting takes a preparation period. Heavy lifting normally fits best in the second half of winter. For a Northern Hemisphere athlete, that is typically January into the first half of February, about six weeks when outdoor training conditions are at their worst. Put the training stress in the gym during that period, leaving enough time afterward to add sport-specific strength work ([[contradictions-and-gaps]], item 76).
