@@ -26,7 +26,7 @@ updated: 2026-12-30
 ## Scaling the week
 - Runs are well spaced, but ample cross training raises total volume. The Top Amateur triathlete version has "an extreme amount of cross training." Most readers, especially non-swimmers, need to scale down to the Competitive Amateur version, which uses bike sessions for supplemental volume.
 - A Run-Focus Week should be challenging, but not so challenging that the following week needs a complete back-off. To cut the week further, there is a trimmed version for an experienced Developing Athlete. Some readers may prefer to move strength to another part of the week.
-- All readers should do the Fab Five and PT Feet sessions at least twice a week ([[fab-five-and-pt-feet]], LMM Ch3, "Staying Unbroken").
+- All readers should do the Fab Five and PT Feet sessions at least once a week; twice is better ([[fab-five-and-pt-feet]], LMM Ch3, "Staying Unbroken").
 - All versions aim to complete a broken marathon early in the week, then end with a long day. Keep easy volume high; it is well tolerated and improves metabolic fitness. Tempo Days should be fast enough, but not so fast that they compromise the rest of the week.
 - When pushing overall run volume, moderate the rest of the program and get the week done with as little stress as possible.
 

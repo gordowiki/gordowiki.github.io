@@ -8,7 +8,7 @@ updated: 2026-12-05
 **Source type for this page:** his own writing (gordo-writing) plus agent reports where labeled.
 
 ## Shape of the program
-- ~18 h 10 min per week averaged over two years to mid-Sept 2026; about 3,500 workouts and about 3,550 hours; 4:1 cross-training to running; about 5% of time above Green, Zones 3 to 5 about 12% ([[book-low-mileage-marathoner]]).
+- ~18 h 10 min per week averaged over two years ending August 2026; about 3,500 workouts and about 3,550 hours; 4:1 cross-training to running; about 6% of time above Green, Zones 3 to 5 about 12% ([[book-low-mileage-marathoner]]).
 - More than 95% of sessions in the 1,200-day return built general capacity; one peak per year; long anabolic blocks ([[src-gw-blocks-and-periodization]], 2025-09-01).
 - The Nov 2026 14-day window: 92% of HR-zone time in Zone 1 ([[src-zone-seminar-bek]]).
 - Weight about 78 kg and body-weight aims: [[training-weight-and-body-composition]].

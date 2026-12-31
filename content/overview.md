@@ -32,6 +32,5 @@ Every page cites where its claims come from. Source pages say what kind of sourc
 
 ## Open questions
 - How much of Gordo's recent marathon-style structure (priming, doubles) matches Bakken's book versus Almgren's marathon adaptation.
-- Whether marathon pace is "Green" or "Zone 3" in his terminology ([[contradictions-and-gaps]] item 2).
 - The energy model gap against doubly labeled water ([[src-energy-model-v3-1]]).
 - Many Feel the Byrn posts are not yet ingested; see the [Endurance Essentials archive](https://feelthebyrn.substack.com/archive) for the full list.

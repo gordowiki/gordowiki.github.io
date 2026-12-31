@@ -38,4 +38,4 @@ updated: 2026-12-30
 | D | Half Marathon Racing: [When Things Go Wrong (Race Analysis)](https://feelthebyrn.substack.com/p/race-analysis) and [When Things Go Right (Half Marathon Racing)](https://feelthebyrn.substack.com/p/half-marathon-racing) | | |
 | E | [Doc Hellemans on HRmax Testing](https://feelthebyrn.substack.com/p/doc-hellemans-on-max-heart-rate-testing) | | |
 
-Chapters 13 (Specific Preparation) and 14 (Peaking and Race Week) are still being written.
+Chapter 13 (Specific Preparation) has been written in the December 26, 2026 draft but is not yet posted online. Chapter 14 (Peaking and Race Week) is still being written.

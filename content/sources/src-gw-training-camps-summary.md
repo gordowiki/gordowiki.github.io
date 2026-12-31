@@ -17,7 +17,7 @@ updated: 2026-12-16
 - **Intensity (E).** Train "at, or under, your ability level"; avoid the Red Zone; "Tempo is intense enough for nearly all our hard stuff." His own errors: too much Tempo early in a camp left him unable to cope afterward (I).
 - **Recovery (E).** "Take one extra recovery day for each day of camp," absorb the camp in 10 to 14 days, and test in a low-priority race about 14 days later.
 - **Epic Camp and amateurs (E/I).** Gordo and Scott Molina founded Epic Camp to take experienced amateurs past their limits; he notes a few athletes ruined their health. Camps "are not a requirement for success."
-- **Risks (E).** "Three days of strain is risky for heart health, at any age" (his opinion; no data cited). Don't raise heart rate while sick with a viral infection.
+- **Risks (E).** "Three days of strain is risky for heart health, at any age" (his opinion; no data cited; see [[contradictions-and-gaps]] item 85 for Gordo's December 30, 2026 ruling to frame camp risk around overall health and performance). Don't raise heart rate while sick with a viral infection.
 - **Fueling (E).** Camp is not the time to lose weight: be energy positive; "Across multiple big days, it is not possible to perform well and be light on nutrition."
 - **Placement (E).** A late-spring volume camp can replace a low-priority race; "Have a bias towards training camps."
 
